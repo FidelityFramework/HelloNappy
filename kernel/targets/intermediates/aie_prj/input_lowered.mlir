@@ -1,0 +1,35 @@
+module attributes {llvm.target_triple = "aie2p"} {
+  llvm.mlir.global external @in1_0_cons_buff_1() {addr_space = 0 : i32} : !llvm.array<16 x i32>
+  llvm.mlir.global external @in1_0_cons_buff_0() {addr_space = 0 : i32} : !llvm.array<16 x i32>
+  llvm.mlir.global external @in2_0_cons_buff_1() {addr_space = 0 : i32} : !llvm.array<16 x i32>
+  llvm.mlir.global external @in2_0_cons_buff_0() {addr_space = 0 : i32} : !llvm.array<16 x i32>
+  llvm.mlir.global external @out_0_buff_1() {addr_space = 0 : i32} : !llvm.array<16 x i32>
+  llvm.mlir.global external @out_0_buff_0() {addr_space = 0 : i32} : !llvm.array<16 x i32>
+  llvm.mlir.global external @in1_1_cons_buff_1() {addr_space = 0 : i32} : !llvm.array<16 x i32>
+  llvm.mlir.global external @in1_1_cons_buff_0() {addr_space = 0 : i32} : !llvm.array<16 x i32>
+  llvm.mlir.global external @in2_1_cons_buff_1() {addr_space = 0 : i32} : !llvm.array<16 x i32>
+  llvm.mlir.global external @in2_1_cons_buff_0() {addr_space = 0 : i32} : !llvm.array<16 x i32>
+  llvm.mlir.global external @out_1_buff_1() {addr_space = 0 : i32} : !llvm.array<16 x i32>
+  llvm.mlir.global external @out_1_buff_0() {addr_space = 0 : i32} : !llvm.array<16 x i32>
+  llvm.mlir.global external @in1_2_cons_buff_1() {addr_space = 0 : i32} : !llvm.array<16 x i32>
+  llvm.mlir.global external @in1_2_cons_buff_0() {addr_space = 0 : i32} : !llvm.array<16 x i32>
+  llvm.mlir.global external @in2_2_cons_buff_1() {addr_space = 0 : i32} : !llvm.array<16 x i32>
+  llvm.mlir.global external @in2_2_cons_buff_0() {addr_space = 0 : i32} : !llvm.array<16 x i32>
+  llvm.mlir.global external @out_2_buff_1() {addr_space = 0 : i32} : !llvm.array<16 x i32>
+  llvm.mlir.global external @out_2_buff_0() {addr_space = 0 : i32} : !llvm.array<16 x i32>
+  llvm.mlir.global external @in1_3_cons_buff_1() {addr_space = 0 : i32} : !llvm.array<16 x i32>
+  llvm.mlir.global external @in1_3_cons_buff_0() {addr_space = 0 : i32} : !llvm.array<16 x i32>
+  llvm.mlir.global external @in2_3_cons_buff_1() {addr_space = 0 : i32} : !llvm.array<16 x i32>
+  llvm.mlir.global external @in2_3_cons_buff_0() {addr_space = 0 : i32} : !llvm.array<16 x i32>
+  llvm.mlir.global external @out_3_buff_1() {addr_space = 0 : i32} : !llvm.array<16 x i32>
+  llvm.mlir.global external @out_3_buff_0() {addr_space = 0 : i32} : !llvm.array<16 x i32>
+  llvm.func @debug_i32(i32) attributes {sym_visibility = "private"}
+  llvm.func @llvm.aie2p.event(i32) attributes {sym_visibility = "private"}
+  llvm.func @llvm.aie2p.put.ms(i32, i32) attributes {sym_visibility = "private"}
+  llvm.func @llvm.aie2p.get.ss() -> !llvm.struct<(i32, i32)> attributes {sym_visibility = "private"}
+  llvm.func @llvm.aie2p.mcd.write.vec(vector<16xi32>, i32) attributes {sym_visibility = "private"}
+  llvm.func @llvm.aie2p.scd.read.vec(i32) -> vector<16xi32> attributes {sym_visibility = "private"}
+  llvm.func @llvm.aie2p.acquire(i32, i32) attributes {sym_visibility = "private"}
+  llvm.func @llvm.aie2p.release(i32, i32) attributes {sym_visibility = "private"}
+}
+

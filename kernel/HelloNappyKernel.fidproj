@@ -1,0 +1,21 @@
+[package]
+name = "HelloNappyKernel"
+version = "0.1.0"
+description = "NPU compute kernel: element-wise multiply on 4 AIE tiles (XDNA2)"
+authors = ["SpeakEZ Technologies, Inc."]
+license = "MIT"
+
+[compilation]
+target = "npu"
+
+[platform]
+runtime_model = "xdna"
+vendor = "amd"
+family = "xdna2"
+
+[build]
+sources = [
+    "src/Kernel.clef"
+]
+output = "HelloNappyKernel"
+output_kind = "kernel"

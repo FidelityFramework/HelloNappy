@@ -1,0 +1,23 @@
+[
+  {
+    "NodeId": 6,
+    "ElaborationKind": "Saturation",
+    "Result": {
+      "NotApplicable": "Intrinsic Operators.op_Multiply does not need decomposition"
+    }
+  },
+  {
+    "NodeId": 9,
+    "ElaborationKind": "Saturation",
+    "Result": {
+      "NotApplicable": "Intrinsic Operators.op_Multiply does not need decomposition"
+    }
+  },
+  {
+    "NodeId": 11,
+    "ElaborationKind": "Saturation",
+    "Result": {
+      "NotApplicable": "Zero-capture lambda not in value position"
+    }
+  }
+]

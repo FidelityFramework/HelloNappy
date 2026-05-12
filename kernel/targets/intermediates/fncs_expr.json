@@ -1,0 +1,53 @@
+﻿{
+  "version": "1.0",
+  "description": "ClefExpr - Expression-centric view of SemanticGraph",
+  "entryPointCount": 1,
+  "expressions": [
+  {
+    "kind": "ModuleDef",
+    "name": "HelloNappy.Kernel",
+    "members": [
+      {
+      "kind": "Type(Kernel.Shape)",
+      "note": "Full serialization not yet implemented for this expression type"
+    },
+      {
+      "kind": "Type(Kernel.ElementKernel)",
+      "note": "Full serialization not yet implemented for this expression type"
+    },
+      {
+      "kind": "LetBinding",
+      "name": "multiply",
+      "isMutable": false,
+      "value": {
+        "kind": "Lambda",
+        "parameters": [
+          {"name": "a","type": "TApp ({ Name = \"int32\"\n        Module = []\n        ParamKinds = []\n        Layout = Inline (4, 4)\n        NTUKind = Some (NTUint (Fixed 32))\n        FieldCount = 0\n        CaseCount = 0\n        Qualifiers = None\n        FieldPinAttributes = map [] }, [])"},
+          {"name": "b","type": "TApp ({ Name = \"int32\"\n        Module = []\n        ParamKinds = []\n        Layout = Inline (4, 4)\n        NTUKind = Some (NTUint (Fixed 32))\n        FieldCount = 0\n        CaseCount = 0\n        Qualifiers = None\n        FieldPinAttributes = map [] }, [])"}
+        ],
+        "body": {
+          "kind": "TypeAnnotation",
+          "note": "Full serialization not yet implemented for this expression type"
+        },
+        "returnType": "TFun\n  (TApp ({ Name = \"int32\"\n           Module = []\n           ParamKinds = []\n           Layout = Inline (4, 4)\n           NTUKind = Some (NTUint (Fixed 32))\n           FieldCount = 0\n           CaseCount = 0\n           Qualifiers = None\n           FieldPinAttributes = map [] }, []),\n   TApp ({ Name = \"int32\"\n           Module = []\n           ParamKinds = []\n           Layout = Inline (4, 4)\n           NTUKind = Some (NTUint (Fixed 32))\n           FieldCount = 0\n           CaseCount = 0\n           Qualifiers = None\n           FieldPinAttributes = map [] }, []))",
+        "srtpResolution": null,
+        "enclosingFunction": {"None": true}
+      },
+      "body": null,
+      "type": "TFun\n  (TApp ({ Name = \"int32\"\n           Module = []\n           ParamKinds = []\n           Layout = Inline (4, 4)\n           NTUKind = Some (NTUint (Fixed 32))\n           FieldCount = 0\n           CaseCount = 0\n           Qualifiers = None\n           FieldPinAttributes = map [] }, []),\n   TFun\n     (TApp ({ Name = \"int32\"\n              Module = []\n              ParamKinds = []\n              Layout = Inline (4, 4)\n              NTUKind = Some (NTUint (Fixed 32))\n              FieldCount = 0\n              CaseCount = 0\n              Qualifiers = None\n              FieldPinAttributes = map [] }, []),\n      TApp ({ Name = \"int32\"\n              Module = []\n              ParamKinds = []\n              Layout = Inline (4, 4)\n              NTUKind = Some (NTUint (Fixed 32))\n              FieldCount = 0\n              CaseCount = 0\n              Qualifiers = None\n              FieldPinAttributes = map [] }, [])))"
+    },
+      {
+      "kind": "LetBinding",
+      "name": "emul",
+      "isMutable": false,
+      "value": {
+        "kind": "TypeAnnotation",
+        "note": "Full serialization not yet implemented for this expression type"
+      },
+      "body": null,
+      "type": "TApp\n  ({ Name = \"Kernel.ElementKernel\"\n     Module = [\"HelloNappy\"; \"Kernel\"]\n     ParamKinds = [Type]\n     Layout = Inline (32, 8)\n     NTUKind = None\n     FieldCount = 2\n     CaseCount = 0\n     Qualifiers = None\n     FieldPinAttributes = map [] }, [TApp ({ Name = \"int32\"\n                                             Module = []\n                                             ParamKinds = []\n                                             Layout = Inline (4, 4)\n                                             NTUKind = Some (NTUint (Fixed 32))\n                                             FieldCount = 0\n                                             CaseCount = 0\n                                             Qualifiers = None\n                                             FieldPinAttributes = map [] }, [])])"
+    }
+    ]
+  }
+]
+}

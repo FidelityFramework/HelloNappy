@@ -1,0 +1,193 @@
+﻿{
+  "summary": {
+    "phase": 4,
+    "phaseName": "Reachability Analysis",
+    "timestamp": "2026-03-13T22:12:46.3934673Z",
+    "nodeCount": 21,
+    "reachableCount": 19,
+    "entryPointCount": 1,
+    "diagnosticCount": 0,
+    "errorCount": 0,
+    "elapsedMs": 0
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "kind": "TypeDef\n  (\"Kernel.Shape\",\n   RecordDef\n     [(\"Elements\", TApp ({ Name = \"int\"\n                           Module = []\n                           ParamKinds = []\n                           Layout = ...",
+      "type": "TApp ({ Name = \"Kernel.Shape\"\n        Module = [\"HelloNappy\"; \"Kernel\"]\n        ParamKinds = []\n        Layout = Inline (16, 8)\n        NTUKind = None\n        FieldCount = 2\n        CaseCount = 0\n        Qualifiers = None\n        FieldPinAttributes = map [] }, [])",
+      "isReachable": true,
+      "children": [],
+      "range": "/home/hhh/repos/HelloNappy/kernel/src/Kernel.clef:8:0"
+    },
+    {
+      "id": 1,
+      "kind": "TypeDef\n  (\"Kernel.ElementKernel\",\n   RecordDef\n     [(\"Compute\",\n       TFun\n         (TVar\n            { Id = 4\n              Name = \"'T\"\n              Kind = Type\n              Constraints = []\n ...",
+      "type": "TApp ({ Name = \"Kernel.ElementKernel\"\n        Module = [\"HelloNappy\"; \"Kernel\"]\n        ParamKinds = [Type]\n        Layout = Inline (32, 8)\n        NTUKind = None\n        FieldCount = 2\n        CaseCount = 0\n        Qualifiers = None\n        FieldPinAttributes = map [] }, [])",
+      "isReachable": true,
+      "children": [],
+      "range": "/home/hhh/repos/HelloNappy/kernel/src/Kernel.clef:15:0"
+    },
+    {
+      "id": 2,
+      "kind": "PatternBinding \"a\"",
+      "type": "TApp ({ Name = \"int32\"\n        Module = []\n        ParamKinds = []\n        Layout = Inline (4, 4)\n        NTUKind = Some (NTUint (Fixed 32))\n        FieldCount = 0\n        CaseCount = 0\n        Qualifiers = None\n        FieldPinAttributes = map [] }, [])",
+      "isReachable": true,
+      "children": [],
+      "parent": 11,
+      "range": "/home/hhh/repos/HelloNappy/kernel/src/Kernel.clef:26:0"
+    },
+    {
+      "id": 3,
+      "kind": "PatternBinding \"b\"",
+      "type": "TApp ({ Name = \"int32\"\n        Module = []\n        ParamKinds = []\n        Layout = Inline (4, 4)\n        NTUKind = Some (NTUint (Fixed 32))\n        FieldCount = 0\n        CaseCount = 0\n        Qualifiers = None\n        FieldPinAttributes = map [] }, [])",
+      "isReachable": true,
+      "children": [],
+      "parent": 11,
+      "range": "/home/hhh/repos/HelloNappy/kernel/src/Kernel.clef:26:0"
+    },
+    {
+      "id": 4,
+      "kind": "Intrinsic { Module = Operators\n            Operation = \"op_Multiply\"\n            Category = Arithmetic\n            FullName = \"op_Multiply\" }",
+      "type": "TFun\n  (TApp ({ Name = \"int32\"\n           Module = []\n           ParamKinds = []\n           Layout = Inline (4, 4)\n           NTUKind = Some (NTUint (Fixed 32))\n           FieldCount = 0\n           CaseCount = 0\n           Qualifiers = None\n           FieldPinAttributes = map [] }, []),\n   TFun\n     (TApp ({ Name = \"int32\"\n              Module = []\n              ParamKinds = []\n              Layout = Inline (4, 4)\n              NTUKind = Some (NTUint (Fixed 32))\n              FieldCount = 0\n              CaseCount = 0\n              Qualifiers = None\n              FieldPinAttributes = map [] }, []),\n      TApp ({ Name = \"int32\"\n              Module = []\n              ParamKinds = []\n              Layout = Inline (4, 4)\n              NTUKind = Some (NTUint (Fixed 32))\n              FieldCount = 0\n              CaseCount = 0\n              Qualifiers = None\n              FieldPinAttributes = map [] }, [])))",
+      "isReachable": false,
+      "children": [],
+      "range": "/home/hhh/repos/HelloNappy/kernel/src/Kernel.clef:28:47"
+    },
+    {
+      "id": 5,
+      "kind": "VarRef (\"a\", Some (NodeId 2))",
+      "type": "TApp ({ Name = \"int32\"\n        Module = []\n        ParamKinds = []\n        Layout = Inline (4, 4)\n        NTUKind = Some (NTUint (Fixed 32))\n        FieldCount = 0\n        CaseCount = 0\n        Qualifiers = None\n        FieldPinAttributes = map [] }, [])",
+      "isReachable": true,
+      "children": [],
+      "range": "/home/hhh/repos/HelloNappy/kernel/src/Kernel.clef:28:45"
+    },
+    {
+      "id": 6,
+      "kind": "Application (NodeId 4, [NodeId 5])",
+      "type": "TFun\n  (TApp ({ Name = \"int32\"\n           Module = []\n           ParamKinds = []\n           Layout = Inline (4, 4)\n           NTUKind = Some (NTUint (Fixed 32))\n           FieldCount = 0\n           CaseCount = 0\n           Qualifiers = None\n           FieldPinAttributes = map [] }, []),\n   TApp ({ Name = \"int32\"\n           Module = []\n           ParamKinds = []\n           Layout = Inline (4, 4)\n           NTUKind = Some (NTUint (Fixed 32))\n           FieldCount = 0\n           CaseCount = 0\n           Qualifiers = None\n           FieldPinAttributes = map [] }, []))",
+      "isReachable": false,
+      "children": [4,5],
+      "range": "/home/hhh/repos/HelloNappy/kernel/src/Kernel.clef:28:45"
+    },
+    {
+      "id": 7,
+      "kind": "VarRef (\"b\", Some (NodeId 3))",
+      "type": "TApp ({ Name = \"int32\"\n        Module = []\n        ParamKinds = []\n        Layout = Inline (4, 4)\n        NTUKind = Some (NTUint (Fixed 32))\n        FieldCount = 0\n        CaseCount = 0\n        Qualifiers = None\n        FieldPinAttributes = map [] }, [])",
+      "isReachable": true,
+      "children": [],
+      "range": "/home/hhh/repos/HelloNappy/kernel/src/Kernel.clef:28:49"
+    },
+    {
+      "id": 8,
+      "kind": "Intrinsic { Module = Operators\n            Operation = \"op_Multiply\"\n            Category = Arithmetic\n            FullName = \"op_Multiply\" }",
+      "type": "TFun\n  (TApp ({ Name = \"int32\"\n           Module = []\n           ParamKinds = []\n           Layout = Inline (4, 4)\n           NTUKind = Some (NTUint (Fixed 32))\n           FieldCount = 0\n           CaseCount = 0\n           Qualifiers = None\n           FieldPinAttributes = map [] }, []),\n   TFun\n     (TApp ({ Name = \"int32\"\n              Module = []\n              ParamKinds = []\n              Layout = Inline (4, 4)\n              NTUKind = Some (NTUint (Fixed 32))\n              FieldCount = 0\n              CaseCount = 0\n              Qualifiers = None\n              FieldPinAttributes = map [] }, []),\n      TApp ({ Name = \"int32\"\n              Module = []\n              ParamKinds = []\n              Layout = Inline (4, 4)\n              NTUKind = Some (NTUint (Fixed 32))\n              FieldCount = 0\n              CaseCount = 0\n              Qualifiers = None\n              FieldPinAttributes = map [] }, [])))",
+      "isReachable": true,
+      "children": [],
+      "range": "/home/hhh/repos/HelloNappy/kernel/src/Kernel.clef:28:47"
+    },
+    {
+      "id": 9,
+      "kind": "Application (NodeId 8, [NodeId 5; NodeId 7])",
+      "type": "TApp ({ Name = \"int32\"\n        Module = []\n        ParamKinds = []\n        Layout = Inline (4, 4)\n        NTUKind = Some (NTUint (Fixed 32))\n        FieldCount = 0\n        CaseCount = 0\n        Qualifiers = None\n        FieldPinAttributes = map [] }, [])",
+      "isReachable": true,
+      "children": [8,5,7],
+      "parent": 10,
+      "range": "/home/hhh/repos/HelloNappy/kernel/src/Kernel.clef:28:45"
+    },
+    {
+      "id": 10,
+      "kind": "TypeAnnotation (NodeId 9, TApp ({ Name = \"int32\"\n                                  Module = []\n                                  ParamKinds = []\n                                  Layout = Inline (4,...",
+      "type": "TApp ({ Name = \"int32\"\n        Module = []\n        ParamKinds = []\n        Layout = Inline (4, 4)\n        NTUKind = Some (NTUint (Fixed 32))\n        FieldCount = 0\n        CaseCount = 0\n        Qualifiers = None\n        FieldPinAttributes = map [] }, [])",
+      "isReachable": true,
+      "children": [9],
+      "parent": 11,
+      "range": "/home/hhh/repos/HelloNappy/kernel/src/Kernel.clef:28:45",
+      "emissionStrategy": "SeparateFunction(0)"
+    },
+    {
+      "id": 11,
+      "kind": "Lambda\n  ([(\"a\", TApp ({ Name = \"int32\"\n                  Module = []\n                  ParamKinds = []\n                  Layout = Inline (4, 4)\n                  NTUKind = Some (NTUint (Fixed 32))\n...",
+      "type": "TFun\n  (TApp ({ Name = \"int32\"\n           Module = []\n           ParamKinds = []\n           Layout = Inline (4, 4)\n           NTUKind = Some (NTUint (Fixed 32))\n           FieldCount = 0\n           CaseCount = 0\n           Qualifiers = None\n           FieldPinAttributes = map [] }, []),\n   TFun\n     (TApp ({ Name = \"int32\"\n              Module = []\n              ParamKinds = []\n              Layout = Inline (4, 4)\n              NTUKind = Some (NTUint (Fixed 32))\n              FieldCount = 0\n              CaseCount = 0\n              Qualifiers = None\n              FieldPinAttributes = map [] }, []),\n      TApp ({ Name = \"int32\"\n              Module = []\n              ParamKinds = []\n              Layout = Inline (4, 4)\n              NTUKind = Some (NTUint (Fixed 32))\n              FieldCount = 0\n              CaseCount = 0\n              Qualifiers = None\n              FieldPinAttributes = map [] }, [])))",
+      "isReachable": true,
+      "children": [2,3,10],
+      "parent": 12,
+      "range": "/home/hhh/repos/HelloNappy/kernel/src/Kernel.clef:26:0"
+    },
+    {
+      "id": 12,
+      "kind": "Binding (\"multiply\", false, false, None)",
+      "type": "TFun\n  (TApp ({ Name = \"int32\"\n           Module = []\n           ParamKinds = []\n           Layout = Inline (4, 4)\n           NTUKind = Some (NTUint (Fixed 32))\n           FieldCount = 0\n           CaseCount = 0\n           Qualifiers = None\n           FieldPinAttributes = map [] }, []),\n   TFun\n     (TApp ({ Name = \"int32\"\n              Module = []\n              ParamKinds = []\n              Layout = Inline (4, 4)\n              NTUKind = Some (NTUint (Fixed 32))\n              FieldCount = 0\n              CaseCount = 0\n              Qualifiers = None\n              FieldPinAttributes = map [] }, []),\n      TApp ({ Name = \"int32\"\n              Module = []\n              ParamKinds = []\n              Layout = Inline (4, 4)\n              NTUKind = Some (NTUint (Fixed 32))\n              FieldCount = 0\n              CaseCount = 0\n              Qualifiers = None\n              FieldPinAttributes = map [] }, [])))",
+      "isReachable": true,
+      "children": [11],
+      "range": "/home/hhh/repos/HelloNappy/kernel/src/Kernel.clef:26:0"
+    },
+    {
+      "id": 13,
+      "kind": "VarRef (\"multiply\", Some (NodeId 12))",
+      "type": "TFun\n  (TApp ({ Name = \"int32\"\n           Module = []\n           ParamKinds = []\n           Layout = Inline (4, 4)\n           NTUKind = Some (NTUint (Fixed 32))\n           FieldCount = 0\n           CaseCount = 0\n           Qualifiers = None\n           FieldPinAttributes = map [] }, []),\n   TFun\n     (TApp ({ Name = \"int32\"\n              Module = []\n              ParamKinds = []\n              Layout = Inline (4, 4)\n              NTUKind = Some (NTUint (Fixed 32))\n              FieldCount = 0\n              CaseCount = 0\n              Qualifiers = None\n              FieldPinAttributes = map [] }, []),\n      TApp ({ Name = \"int32\"\n              Module = []\n              ParamKinds = []\n              Layout = Inline (4, 4)\n              NTUKind = Some (NTUint (Fixed 32))\n              FieldCount = 0\n              CaseCount = 0\n              Qualifiers = None\n              FieldPinAttributes = map [] }, [])))",
+      "isReachable": true,
+      "children": [],
+      "range": "/home/hhh/repos/HelloNappy/kernel/src/Kernel.clef:33:14"
+    },
+    {
+      "id": 14,
+      "kind": "Literal (Int (64L, NTUint (Resolved Register)))",
+      "type": "TApp ({ Name = \"int\"\n        Module = []\n        ParamKinds = []\n        Layout = PlatformWord\n        NTUKind = Some (NTUint (Resolved Register))\n        FieldCount = 0\n        CaseCount = 0\n        Qualifiers = None\n        FieldPinAttributes = map [] }, [])",
+      "isReachable": true,
+      "children": [],
+      "range": "/home/hhh/repos/HelloNappy/kernel/src/Kernel.clef:34:25"
+    },
+    {
+      "id": 15,
+      "kind": "Literal (Int (16L, NTUint (Resolved Register)))",
+      "type": "TApp ({ Name = \"int\"\n        Module = []\n        ParamKinds = []\n        Layout = PlatformWord\n        NTUKind = Some (NTUint (Resolved Register))\n        FieldCount = 0\n        CaseCount = 0\n        Qualifiers = None\n        FieldPinAttributes = map [] }, [])",
+      "isReachable": true,
+      "children": [],
+      "range": "/home/hhh/repos/HelloNappy/kernel/src/Kernel.clef:34:37"
+    },
+    {
+      "id": 16,
+      "kind": "RecordExpr ([(\"Elements\", NodeId 14); (\"Grain\", NodeId 15)], None)",
+      "type": "TApp ({ Name = \"Kernel.Shape\"\n        Module = [\"HelloNappy\"; \"Kernel\"]\n        ParamKinds = []\n        Layout = Inline (16, 8)\n        NTUKind = None\n        FieldCount = 2\n        CaseCount = 0\n        Qualifiers = None\n        FieldPinAttributes = map [] }, [])",
+      "isReachable": true,
+      "children": [14,15],
+      "range": "/home/hhh/repos/HelloNappy/kernel/src/Kernel.clef:34:12"
+    },
+    {
+      "id": 17,
+      "kind": "RecordExpr ([(\"Compute\", NodeId 13); (\"Shape\", NodeId 16)], None)",
+      "type": "TApp\n  ({ Name = \"Kernel.ElementKernel\"\n     Module = [\"HelloNappy\"; \"Kernel\"]\n     ParamKinds = [Type]\n     Layout = Inline (32, 8)\n     NTUKind = None\n     FieldCount = 2\n     CaseCount = 0\n     Qualifiers = None\n     FieldPinAttributes = map [] }, [TApp ({ Name = \"int32\"\n                                             Module = []\n                                             ParamKinds = []\n                                             Layout = Inline (4, 4)\n                                             NTUKind = Some (NTUint (Fixed 32))\n                                             FieldCount = 0\n                                             CaseCount = 0\n                                             Qualifiers = None\n                                             FieldPinAttributes = map [] }, [])])",
+      "isReachable": true,
+      "children": [13,16],
+      "parent": 18,
+      "range": "/home/hhh/repos/HelloNappy/kernel/src/Kernel.clef:32:34"
+    },
+    {
+      "id": 18,
+      "kind": "TypeAnnotation\n  (NodeId 17,\n   TApp\n     ({ Name = \"Kernel.ElementKernel\"\n        Module = [\"HelloNappy\"; \"Kernel\"]\n        ParamKinds = [Type]\n        Layout = Inline (32, 8)\n        NTUKind = Non...",
+      "type": "TApp\n  ({ Name = \"Kernel.ElementKernel\"\n     Module = [\"HelloNappy\"; \"Kernel\"]\n     ParamKinds = [Type]\n     Layout = Inline (32, 8)\n     NTUKind = None\n     FieldCount = 2\n     CaseCount = 0\n     Qualifiers = None\n     FieldPinAttributes = map [] }, [TApp ({ Name = \"int32\"\n                                             Module = []\n                                             ParamKinds = []\n                                             Layout = Inline (4, 4)\n                                             NTUKind = Some (NTUint (Fixed 32))\n                                             FieldCount = 0\n                                             CaseCount = 0\n                                             Qualifiers = None\n                                             FieldPinAttributes = map [] }, [])])",
+      "isReachable": true,
+      "children": [17],
+      "parent": 19,
+      "range": "/home/hhh/repos/HelloNappy/kernel/src/Kernel.clef:32:34"
+    },
+    {
+      "id": 19,
+      "kind": "Binding (\"emul\", false, false, Some KernelModule)",
+      "type": "TApp\n  ({ Name = \"Kernel.ElementKernel\"\n     Module = [\"HelloNappy\"; \"Kernel\"]\n     ParamKinds = [Type]\n     Layout = Inline (32, 8)\n     NTUKind = None\n     FieldCount = 2\n     CaseCount = 0\n     Qualifiers = None\n     FieldPinAttributes = map [] }, [TApp ({ Name = \"int32\"\n                                             Module = []\n                                             ParamKinds = []\n                                             Layout = Inline (4, 4)\n                                             NTUKind = Some (NTUint (Fixed 32))\n                                             FieldCount = 0\n                                             CaseCount = 0\n                                             Qualifiers = None\n                                             FieldPinAttributes = map [] }, [])])",
+      "isReachable": true,
+      "children": [18],
+      "range": "/home/hhh/repos/HelloNappy/kernel/src/Kernel.clef:30:0"
+    },
+    {
+      "id": 20,
+      "kind": "ModuleDef (\"HelloNappy.Kernel\", [NodeId 0; NodeId 1; NodeId 12; NodeId 19])",
+      "type": "TApp ({ Name = \"unit\"\n        Module = []\n        ParamKinds = []\n        Layout = Inline (0, 1)\n        NTUKind = Some NTUunit\n        FieldCount = 0\n        CaseCount = 0\n        Qualifiers = None\n        FieldPinAttributes = map [] }, [])",
+      "isReachable": true,
+      "children": [0,1,12,19],
+      "range": "/home/hhh/repos/HelloNappy/kernel/src/Kernel.clef:1:0"
+    }
+  ],
+  "entryPoints": [20],
+  "diagnostics": []
+}

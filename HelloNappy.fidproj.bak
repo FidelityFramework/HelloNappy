@@ -1,0 +1,37 @@
+[package]
+name = "HelloNappy"
+version = "0.1.0"
+description = "Clef + Fidelity — NPU Ring Modulator (XDNA2 / Strix Halo)"
+authors = ["SpeakEZ Technologies, Inc."]
+license = "MIT"
+
+[compilation]
+target = "npu"
+
+[platform]
+runtime_model = "xdna"
+os = "linux"
+arch = "x86_64"
+npu_arch = "xdna2"
+word_size = 64
+
+[dependencies]
+# Platform binding — NPU substrate descriptor (must be named "platform")
+platform = { path = "../Fidelity.Platform/NPU/AMD/XDNA2/StrixHalo_NPU/Fidelity.Platform.fidproj" }
+
+# CPU runtime — needed for host-side waveform generation, .WAV I/O, console
+cpu = { path = "../Fidelity.Platform/CPU/Linux/x86_64/Fidelity.Platform.fidproj" }
+
+[build]
+sources = [
+    "src/Dsp.clef",
+    "src/Wav.clef",
+    "src/Spectrum.clef",
+    "src/Prelude.clef",
+    "src/Program.clef"
+]
+output = "HelloNappy"
+output_kind = "console"
+
+[link]
+libraries = ["xrt_coreutil"]

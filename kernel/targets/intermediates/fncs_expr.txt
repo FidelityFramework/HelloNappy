@@ -1,0 +1,284 @@
+﻿=== Entry Point 0 ===
+Module HelloNappy.Kernel:
+  TypeDef
+  ("Kernel.Shape",
+   RecordDef
+     [("Elements", TApp ({ Name = "int"
+                           Module = []
+                           ParamKinds = []
+                           Layout = PlatformWord
+                           NTUKind = Some (NTUint (Resolved Register))
+                           FieldCount = 0
+                           CaseCount = 0
+                           Qualifiers = None
+                           FieldPinAttributes = map [] }, []));
+      ("Grain", TApp ({ Name = "int"
+                        Module = []
+                        ParamKinds = []
+                        Layout = PlatformWord
+                        NTUKind = Some (NTUint (Resolved Register))
+                        FieldCount = 0
+                        CaseCount = 0
+                        Qualifiers = None
+                        FieldPinAttributes = map [] }, []))], [])
+  TypeDef
+  ("Kernel.ElementKernel",
+   RecordDef
+     [("Compute",
+       TFun
+         (TVar
+            { Id = 4
+              Name = "'T"
+              Kind = Type
+              Constraints = []
+              Parent = Bound (TApp ({ Name = "int32"
+                                      Module = []
+                                      ParamKinds = []
+                                      Layout = Inline (4, 4)
+                                      NTUKind = Some (NTUint (Fixed 32))
+                                      FieldCount = 0
+                                      CaseCount = 0
+                                      Qualifiers = None
+                                      FieldPinAttributes = map [] }, []))
+              Range =
+               { File = "/home/hhh/repos/HelloNappy/kernel/src/Kernel.clef"
+                 Start = { Line = 22
+                           Column = 13 }
+                 End = { Line = 22
+                         Column = 15 } } },
+          TFun
+            (TVar
+               { Id = 5
+                 Name = "'T"
+                 Kind = Type
+                 Constraints = []
+                 Parent = Bound (TApp ({ Name = "int32"
+                                         Module = []
+                                         ParamKinds = []
+                                         Layout = Inline (4, 4)
+                                         NTUKind = Some (NTUint (Fixed 32))
+                                         FieldCount = 0
+                                         CaseCount = 0
+                                         Qualifiers = None
+                                         FieldPinAttributes = map [] }, []))
+                 Range =
+                  { File = "/home/hhh/repos/HelloNappy/kernel/src/Kernel.clef"
+                    Start = { Line = 22
+                              Column = 19 }
+                    End = { Line = 22
+                            Column = 21 } } },
+             TVar
+               { Id = 6
+                 Name = "'T"
+                 Kind = Type
+                 Constraints = []
+                 Parent = Bound (TApp ({ Name = "int32"
+                                         Module = []
+                                         ParamKinds = []
+                                         Layout = Inline (4, 4)
+                                         NTUKind = Some (NTUint (Fixed 32))
+                                         FieldCount = 0
+                                         CaseCount = 0
+                                         Qualifiers = None
+                                         FieldPinAttributes = map [] }, []))
+                 Range =
+                  { File = "/home/hhh/repos/HelloNappy/kernel/src/Kernel.clef"
+                    Start = { Line = 22
+                              Column = 25 }
+                    End = { Line = 22
+                            Column = 27 } } })));
+      ("Shape", TApp ({ Name = "Kernel.Shape"
+                        Module = ["HelloNappy"; "Kernel"]
+                        ParamKinds = []
+                        Layout = Inline (16, 8)
+                        NTUKind = None
+                        FieldCount = 2
+                        CaseCount = 0
+                        Qualifiers = None
+                        FieldPinAttributes = map [] }, []))], [])
+  Let multiply =
+    Lambda(a, b) ->
+      TypeAnnotation
+  (Application
+     (Intrinsic
+        ({ Module = Operators
+           Operation = "op_Multiply"
+           Category = Arithmetic
+           FullName = "op_Multiply" }, [],
+         TFun
+           (TApp ({ Name = "int32"
+                    Module = []
+                    ParamKinds = []
+                    Layout = Inline (4, 4)
+                    NTUKind = Some (NTUint (Fixed 32))
+                    FieldCount = 0
+                    CaseCount = 0
+                    Qualifiers = None
+                    FieldPinAttributes = map [] }, []),
+            TFun
+              (TApp ({ Name = "int32"
+                       Module = []
+                       ParamKinds = []
+                       Layout = Inline (4, 4)
+                       NTUKind = Some (NTUint (Fixed 32))
+                       FieldCount = 0
+                       CaseCount = 0
+                       Qualifiers = None
+                       FieldPinAttributes = map [] }, []),
+               TApp ({ Name = "int32"
+                       Module = []
+                       ParamKinds = []
+                       Layout = Inline (4, 4)
+                       NTUKind = Some (NTUint (Fixed 32))
+                       FieldCount = 0
+                       CaseCount = 0
+                       Qualifiers = None
+                       FieldPinAttributes = map [] }, [])))),
+      [Variable
+         ("a", TApp ({ Name = "int32"
+                       Module = []
+                       ParamKinds = []
+                       Layout = Inline (4, 4)
+                       NTUKind = Some (NTUint (Fixed 32))
+                       FieldCount = 0
+                       CaseCount = 0
+                       Qualifiers = None
+                       FieldPinAttributes = map [] }, []), false,
+          Some (NodeId 2));
+       Variable
+         ("b", TApp ({ Name = "int32"
+                       Module = []
+                       ParamKinds = []
+                       Layout = Inline (4, 4)
+                       NTUKind = Some (NTUint (Fixed 32))
+                       FieldCount = 0
+                       CaseCount = 0
+                       Qualifiers = None
+                       FieldPinAttributes = map [] }, []), false,
+          Some (NodeId 3))], TApp ({ Name = "int32"
+                                     Module = []
+                                     ParamKinds = []
+                                     Layout = Inline (4, 4)
+                                     NTUKind = Some (NTUint (Fixed 32))
+                                     FieldCount = 0
+                                     CaseCount = 0
+                                     Qualifiers = None
+                                     FieldPinAttributes = map [] }, []), None),
+   TApp ({ Name = "int32"
+           Module = []
+           ParamKinds = []
+           Layout = Inline (4, 4)
+           NTUKind = Some (NTUint (Fixed 32))
+           FieldCount = 0
+           CaseCount = 0
+           Qualifiers = None
+           FieldPinAttributes = map [] }, []))
+  Let emul =
+    TypeAnnotation
+  (RecordExpr
+     ([("Compute",
+        Variable
+          ("multiply",
+           TFun
+             (TApp ({ Name = "int32"
+                      Module = []
+                      ParamKinds = []
+                      Layout = Inline (4, 4)
+                      NTUKind = Some (NTUint (Fixed 32))
+                      FieldCount = 0
+                      CaseCount = 0
+                      Qualifiers = None
+                      FieldPinAttributes = map [] }, []),
+              TFun
+                (TApp ({ Name = "int32"
+                         Module = []
+                         ParamKinds = []
+                         Layout = Inline (4, 4)
+                         NTUKind = Some (NTUint (Fixed 32))
+                         FieldCount = 0
+                         CaseCount = 0
+                         Qualifiers = None
+                         FieldPinAttributes = map [] }, []),
+                 TApp ({ Name = "int32"
+                         Module = []
+                         ParamKinds = []
+                         Layout = Inline (4, 4)
+                         NTUKind = Some (NTUint (Fixed 32))
+                         FieldCount = 0
+                         CaseCount = 0
+                         Qualifiers = None
+                         FieldPinAttributes = map [] }, []))), false,
+           Some (NodeId 12)));
+       ("Shape",
+        RecordExpr
+          ([("Elements",
+             Literal
+               (Int (64L, NTUint (Resolved Register)),
+                TApp ({ Name = "int"
+                        Module = []
+                        ParamKinds = []
+                        Layout = PlatformWord
+                        NTUKind = Some (NTUint (Resolved Register))
+                        FieldCount = 0
+                        CaseCount = 0
+                        Qualifiers = None
+                        FieldPinAttributes = map [] }, [])));
+            ("Grain",
+             Literal
+               (Int (16L, NTUint (Resolved Register)),
+                TApp ({ Name = "int"
+                        Module = []
+                        ParamKinds = []
+                        Layout = PlatformWord
+                        NTUKind = Some (NTUint (Resolved Register))
+                        FieldCount = 0
+                        CaseCount = 0
+                        Qualifiers = None
+                        FieldPinAttributes = map [] }, [])))], None,
+           TApp ({ Name = "Kernel.Shape"
+                   Module = ["HelloNappy"; "Kernel"]
+                   ParamKinds = []
+                   Layout = Inline (16, 8)
+                   NTUKind = None
+                   FieldCount = 2
+                   CaseCount = 0
+                   Qualifiers = None
+                   FieldPinAttributes = map [] }, [])))], None,
+      TApp
+        ({ Name = "Kernel.ElementKernel"
+           Module = ["HelloNappy"; "Kernel"]
+           ParamKinds = [Type]
+           Layout = Inline (32, 8)
+           NTUKind = None
+           FieldCount = 2
+           CaseCount = 0
+           Qualifiers = None
+           FieldPinAttributes = map [] },
+         [TApp ({ Name = "int32"
+                  Module = []
+                  ParamKinds = []
+                  Layout = Inline (4, 4)
+                  NTUKind = Some (NTUint (Fixed 32))
+                  FieldCount = 0
+                  CaseCount = 0
+                  Qualifiers = None
+                  FieldPinAttributes = map [] }, [])])),
+   TApp
+     ({ Name = "Kernel.ElementKernel"
+        Module = ["HelloNappy"; "Kernel"]
+        ParamKinds = [Type]
+        Layout = Inline (32, 8)
+        NTUKind = None
+        FieldCount = 2
+        CaseCount = 0
+        Qualifiers = None
+        FieldPinAttributes = map [] },
+      [TApp ({ Name = "int32"
+               Module = []
+               ParamKinds = []
+               Layout = Inline (4, 4)
+               NTUKind = Some (NTUint (Fixed 32))
+               FieldCount = 0
+               CaseCount = 0
+               Qualifiers = None
+               FieldPinAttributes = map [] }, [])]))

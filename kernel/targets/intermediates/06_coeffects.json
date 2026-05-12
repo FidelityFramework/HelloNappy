@@ -1,0 +1,263 @@
+{
+  "declarationRootLambdas": [
+    {
+      "Item1": 18,
+      "Item2": "KernelModule"
+    }
+  ],
+  "description": "PSGElaboration coeffects - complete nanopass visibility",
+  "mutability": {
+    "AddressedMutableBindings": [],
+    "ModifiedVarsInLoopBodies": [],
+    "ModuleLevelMutableBindings": []
+  },
+  "patternBindings": {
+    "CasePatternBindings": [],
+    "EntryPatternBindings": []
+  },
+  "ssaAssignment": {
+    "LambdaNames": [
+      {
+        "Item1": 11,
+        "Item2": "multiply"
+      },
+      {
+        "Item1": 12,
+        "Item2": "multiply"
+      }
+    ],
+    "Lambdas": [
+      {
+        "NodeId": 11,
+        "Name": "multiply",
+        "Type": "TFun\n  (TApp ({ Name = \u0022int32\u0022\n           Module = []\n           ParamKinds = []\n           Layout = Inline (4, 4)\n           NTUKind = Some (NTUint (Fixed 32))\n           FieldCount = 0\n           CaseCount = 0\n           Qualifiers = None\n           FieldPinAttributes = map [] }, []),\n   TFun\n     (TApp ({ Name = \u0022int32\u0022\n              Module = []\n              ParamKinds = []\n              Layout = Inline (4, 4)\n              NTUKind = Some (NTUint (Fixed 32))\n              FieldCount = 0\n              CaseCount = 0\n              Qualifiers = None\n              FieldPinAttributes = map [] }, []),\n      TApp ({ Name = \u0022int32\u0022\n              Module = []\n              ParamKinds = []\n              Layout = Inline (4, 4)\n              NTUKind = Some (NTUint (Fixed 32))\n              FieldCount = 0\n              CaseCount = 0\n              Qualifiers = None\n              FieldPinAttributes = map [] }, [])))",
+        "ParamCount": 2
+      }
+    ],
+    "DeclarationRootLambdas": [
+      {
+        "Item1": 18,
+        "Item2": "KernelModule"
+      }
+    ],
+    "NodeSSACount": 8,
+    "NodeSSAAssignments": [
+      {
+        "NodeId": 2,
+        "NodeKind": "PatternBinding(a)",
+        "SSAs": [
+          {
+            "Kind": "Arg",
+            "Index": 0,
+            "Display": "%arg0"
+          }
+        ],
+        "ResultSSA": {
+          "Kind": "Arg",
+          "Index": 0,
+          "Display": "%arg0"
+        },
+        "ParentFunction": "multiply"
+      },
+      {
+        "NodeId": 3,
+        "NodeKind": "PatternBinding(b)",
+        "SSAs": [
+          {
+            "Kind": "Arg",
+            "Index": 1,
+            "Display": "%arg1"
+          }
+        ],
+        "ResultSSA": {
+          "Kind": "Arg",
+          "Index": 1,
+          "Display": "%arg1"
+        },
+        "ParentFunction": "multiply"
+      },
+      {
+        "NodeId": 5,
+        "NodeKind": "VarRef(a -\u003E 2)",
+        "SSAs": [
+          {
+            "Kind": "V",
+            "Index": 1,
+            "Display": "%v1"
+          },
+          {
+            "Kind": "V",
+            "Index": 2,
+            "Display": "%v2"
+          }
+        ],
+        "ResultSSA": {
+          "Kind": "V",
+          "Index": 2,
+          "Display": "%v2"
+        },
+        "ParentFunction": "multiply"
+      },
+      {
+        "NodeId": 7,
+        "NodeKind": "VarRef(b -\u003E 3)",
+        "SSAs": [
+          {
+            "Kind": "V",
+            "Index": 3,
+            "Display": "%v3"
+          },
+          {
+            "Kind": "V",
+            "Index": 4,
+            "Display": "%v4"
+          }
+        ],
+        "ResultSSA": {
+          "Kind": "V",
+          "Index": 4,
+          "Display": "%v4"
+        },
+        "ParentFunction": "multiply"
+      },
+      {
+        "NodeId": 8,
+        "NodeKind": "Intrinsic(op_Multiply)",
+        "SSAs": [
+          {
+            "Kind": "V",
+            "Index": 0,
+            "Display": "%v0"
+          }
+        ],
+        "ResultSSA": {
+          "Kind": "V",
+          "Index": 0,
+          "Display": "%v0"
+        },
+        "ParentFunction": "multiply"
+      },
+      {
+        "NodeId": 9,
+        "NodeKind": "Application(8, [5, 7])",
+        "SSAs": [
+          {
+            "Kind": "V",
+            "Index": 5,
+            "Display": "%v5"
+          },
+          {
+            "Kind": "V",
+            "Index": 6,
+            "Display": "%v6"
+          },
+          {
+            "Kind": "V",
+            "Index": 7,
+            "Display": "%v7"
+          },
+          {
+            "Kind": "V",
+            "Index": 8,
+            "Display": "%v8"
+          },
+          {
+            "Kind": "V",
+            "Index": 9,
+            "Display": "%v9"
+          }
+        ],
+        "ResultSSA": {
+          "Kind": "V",
+          "Index": 9,
+          "Display": "%v9"
+        },
+        "ParentFunction": "multiply"
+      },
+      {
+        "NodeId": 10,
+        "NodeKind": "TypeAnnotation(9)",
+        "SSAs": [
+          {
+            "Kind": "V",
+            "Index": 10,
+            "Display": "%v10"
+          }
+        ],
+        "ResultSSA": {
+          "Kind": "V",
+          "Index": 10,
+          "Display": "%v10"
+        },
+        "ParentFunction": "multiply"
+      },
+      {
+        "NodeId": 12,
+        "NodeKind": "Binding(multiply)",
+        "SSAs": [
+          {
+            "Kind": "V",
+            "Index": 0,
+            "Display": "%v0"
+          },
+          {
+            "Kind": "V",
+            "Index": 1,
+            "Display": "%v1"
+          },
+          {
+            "Kind": "V",
+            "Index": 2,
+            "Display": "%v2"
+          }
+        ],
+        "ResultSSA": {
+          "Kind": "V",
+          "Index": 2,
+          "Display": "%v2"
+        },
+        "ParentFunction": null
+      }
+    ],
+    "ClosureLayouts": [],
+    "NodeSSAMap": {
+      "10": [
+        "%v10"
+      ],
+      "12": [
+        "%v0",
+        "%v1",
+        "%v2"
+      ],
+      "2": [
+        "%arg0"
+      ],
+      "3": [
+        "%arg1"
+      ],
+      "5": [
+        "%v1",
+        "%v2"
+      ],
+      "7": [
+        "%v3",
+        "%v4"
+      ],
+      "8": [
+        "%v0"
+      ],
+      "9": [
+        "%v5",
+        "%v6",
+        "%v7",
+        "%v8",
+        "%v9"
+      ]
+    }
+  },
+  "strings": [],
+  "version": "2.0",
+  "yieldStates": {
+    "SeqYields": []
+  }
+}

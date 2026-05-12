@@ -1,0 +1,35 @@
+/// HelloNappy NPU Kernel
+///
+/// Element-wise multiply dispatched across 4 AIE tiles.
+/// The compute function is a pure binary function; the compiler
+/// generates all spatial coordination (tiles, FIFOs, DMA).
+module HelloNappy.Kernel
+
+/// Shape descriptor: total elements and elements per tile.
+/// The compiler derives tile count as Elements / Grain.
+type Shape = {
+    Elements: int
+    Grain: int
+}
+
+/// ElementKernel<'T>: apply a binary function element-wise
+/// over two input buffers of 'T, producing an output buffer of 'T.
+///
+/// Analogous to Design<'State> for FPGA:
+///   Design<'S>         = { InitialState: 'S; Step: 'S -> 'S }
+///   ElementKernel<'T>  = { Compute: 'T -> 'T -> 'T; Shape: Shape }
+type ElementKernel<'T> = {
+    Compute: 'T -> 'T -> 'T
+    Shape: Shape
+}
+
+/// The computation: a pure binary function.
+/// This is the entire algorithmic content of the kernel.
+let multiply (a: int32) (b: int32) : int32 = a * b
+
+/// 64 elements, 16 per tile = 4 AIE tiles.
+[<KernelModule>]
+let emul : ElementKernel<int32> = {
+    Compute = multiply
+    Shape = { Elements = 64; Grain = 16 }
+}

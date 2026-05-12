@@ -1,0 +1,31 @@
+[package]
+name = "HelloNappy"
+version = "0.1.0"
+description = "Clef + Fidelity — NPU element-wise multiply via XRT (XDNA2 / Strix Halo)"
+authors = ["SpeakEZ Technologies, Inc."]
+license = "MIT"
+
+[compilation]
+target = "cpu"
+
+[platform]
+runtime_model = "libc"
+os = "linux"
+arch = "x86_64"
+word_size = 64
+
+[dependencies]
+platform = { path = "../Fidelity.Platform/CPU/Linux/x86_64/Fidelity.Platform.fidproj" }
+# Farscape-generated libc bindings (open, read, lseek, close, etc.)
+libc = { path = "../Fidelity.Platform/CPU/Linux/x86_64/Fidelity.Libc.fidproj" }
+
+[build]
+sources = [
+    "src/XrtCppBindings.clef",
+    "src/Program.clef"
+]
+output = "HelloNappy"
+output_kind = "console"
+
+# [link] section removed — xrt_coreutil is loaded at runtime via dlopen/dlsym.
+# Dynamic FidelityExtern bindings (library != "c") no longer need -l flags.

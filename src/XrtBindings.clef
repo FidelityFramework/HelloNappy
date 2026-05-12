@@ -1,0 +1,111 @@
+/// Minimal XRT C API bindings for HelloNappy.
+///
+/// Hand-rolled [<FidelityExtern>] declarations for the subset of xrt_coreutil
+/// needed to open a device, allocate buffers, dispatch a kernel, and read
+/// results. Follows the same pattern as sample 17 (ExternCall / CMemory.clef).
+///
+/// Updated for MLIR_AIE DPU kernel dispatch protocol:
+///   - Instruction buffer allocation and write
+///   - xrtRunSetArg for DPU kernel arguments (opcode, instr, ninstr, bo0..bo2)
+///
+/// Once CCS supports the full Farscape-generated binding surface, these
+/// can be replaced by `open Fidelity.XRT.Device.Api` etc.
+module HelloNappy.Xrt
+
+// ─── Device ───
+
+[<FidelityExtern("xrt_coreutil", "xrtDeviceOpen")>]
+let xrtDeviceOpen (index: uint) : option<nativeint> =
+    NativeDefault.zeroed ()
+
+[<FidelityExtern("xrt_coreutil", "xrtDeviceClose")>]
+let xrtDeviceClose (dhdl: nativeint) : int =
+    NativeDefault.zeroed ()
+
+[<FidelityExtern("xrt_coreutil", "xrtDeviceLoadXclbinFile")>]
+let xrtDeviceLoadXclbinFile (dhdl: nativeint) (path: nativeptr<byte>) : int =
+    NativeDefault.zeroed ()
+
+// ─── Buffer ───
+
+[<FidelityExtern("xrt_coreutil", "xrtBOAlloc")>]
+let xrtBOAlloc (dhdl: nativeint) (size: unativeint) (flags: uint64) (grp: uint) : option<nativeint> =
+    NativeDefault.zeroed ()
+
+[<FidelityExtern("xrt_coreutil", "xrtBOFree")>]
+let xrtBOFree (bhdl: nativeint) : int =
+    NativeDefault.zeroed ()
+
+[<FidelityExtern("xrt_coreutil", "xrtBOMap")>]
+let xrtBOMap (bhdl: nativeint) : option<nativeint> =
+    NativeDefault.zeroed ()
+
+[<FidelityExtern("xrt_coreutil", "xrtBOSync")>]
+let xrtBOSync (bhdl: nativeint) (dir: int) (size: unativeint) (offset: unativeint) : int =
+    NativeDefault.zeroed ()
+
+/// Write data to a buffer object at a given offset.
+/// Used for copying instruction data into the instruction BO.
+[<FidelityExtern("xrt_coreutil", "xrtBOWrite")>]
+let xrtBOWrite (bhdl: nativeint) (src: nativeptr<byte>) (size: unativeint) (offset: unativeint) : int =
+    NativeDefault.zeroed ()
+
+/// Get the size of a buffer object in bytes.
+[<FidelityExtern("xrt_coreutil", "xrtBOSize")>]
+let xrtBOSize (bhdl: nativeint) : unativeint =
+    NativeDefault.zeroed ()
+
+// ─── Xclbin ───
+
+[<FidelityExtern("xrt_coreutil", "xrtXclbinAllocFilename")>]
+let xrtXclbinAllocFilename (path: nativeptr<byte>) : option<nativeint> =
+    NativeDefault.zeroed ()
+
+[<FidelityExtern("xrt_coreutil", "xrtXclbinGetUUID")>]
+let xrtXclbinGetUUID (xhdl: nativeint) (uuid: nativeptr<byte>) : int =
+    NativeDefault.zeroed ()
+
+[<FidelityExtern("xrt_coreutil", "xrtXclbinFreeHandle")>]
+let xrtXclbinFreeHandle (xhdl: nativeint) : int =
+    NativeDefault.zeroed ()
+
+// ─── Kernel ───
+
+[<FidelityExtern("xrt_coreutil", "xrtPLKernelOpen")>]
+let xrtPLKernelOpen (dhdl: nativeint) (uuid: nativeptr<byte>) (name: nativeptr<byte>) : option<nativeint> =
+    NativeDefault.zeroed ()
+
+[<FidelityExtern("xrt_coreutil", "xrtKernelClose")>]
+let xrtKernelClose (khdl: nativeint) : int =
+    NativeDefault.zeroed ()
+
+// ─── Run ───
+
+[<FidelityExtern("xrt_coreutil", "xrtRunOpen")>]
+let xrtRunOpen (khdl: nativeint) : option<nativeint> =
+    NativeDefault.zeroed ()
+
+/// Set a scalar kernel argument (uint64).
+/// For DPU kernel: index 0 = opcode (uint64).
+[<FidelityExtern("xrt_coreutil", "xrtRunSetArg")>]
+let xrtRunSetArgScalar (rhdl: nativeint) (index: int) (value: uint64) : int =
+    NativeDefault.zeroed ()
+
+/// Set a buffer object kernel argument.
+/// For DPU kernel: index 3,4,5 = bo0,bo1,bo2 (data buffers).
+/// Also used for index 1 = instruction BO.
+[<FidelityExtern("xrt_coreutil", "xrtRunSetArg")>]
+let xrtRunSetArgBO (rhdl: nativeint) (index: int) (bhdl: nativeint) : int =
+    NativeDefault.zeroed ()
+
+[<FidelityExtern("xrt_coreutil", "xrtRunStart")>]
+let xrtRunStart (rhdl: nativeint) : int =
+    NativeDefault.zeroed ()
+
+[<FidelityExtern("xrt_coreutil", "xrtRunWait")>]
+let xrtRunWait (rhdl: nativeint) : int =
+    NativeDefault.zeroed ()
+
+[<FidelityExtern("xrt_coreutil", "xrtRunClose")>]
+let xrtRunClose (rhdl: nativeint) : int =
+    NativeDefault.zeroed ()

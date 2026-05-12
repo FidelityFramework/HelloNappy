@@ -1,0 +1,3914 @@
+{
+  "kind": "Saturation",
+  "recipeCount": 426,
+  "totalNewNodes": 497,
+  "recipes": [
+  {
+    "originalNodeId": 664,
+    "replacementRootId": 7631,
+    "newNodeIds": [7629, 7630, 7631],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "NativePtr.read"
+  },
+  {
+    "originalNodeId": 686,
+    "replacementRootId": 7632,
+    "newNodeIds": [7632],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 688,
+    "replacementRootId": 7633,
+    "newNodeIds": [7633],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 689,
+    "replacementRootId": 7634,
+    "newNodeIds": [7634],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 693,
+    "replacementRootId": 7635,
+    "newNodeIds": [7635],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 710,
+    "replacementRootId": 7636,
+    "newNodeIds": [7636],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 712,
+    "replacementRootId": 7637,
+    "newNodeIds": [7637],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 713,
+    "replacementRootId": 7638,
+    "newNodeIds": [7638],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 717,
+    "replacementRootId": 7639,
+    "newNodeIds": [7639],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 740,
+    "replacementRootId": 7640,
+    "newNodeIds": [7640],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 742,
+    "replacementRootId": 7641,
+    "newNodeIds": [7641],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 743,
+    "replacementRootId": 7642,
+    "newNodeIds": [7642],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 747,
+    "replacementRootId": 7643,
+    "newNodeIds": [7643],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 770,
+    "replacementRootId": 7644,
+    "newNodeIds": [7644],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 772,
+    "replacementRootId": 7645,
+    "newNodeIds": [7645],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 773,
+    "replacementRootId": 7646,
+    "newNodeIds": [7646],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 777,
+    "replacementRootId": 7647,
+    "newNodeIds": [7647],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 803,
+    "replacementRootId": 7648,
+    "newNodeIds": [7648],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 805,
+    "replacementRootId": 7649,
+    "newNodeIds": [7649],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 806,
+    "replacementRootId": 7650,
+    "newNodeIds": [7650],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 810,
+    "replacementRootId": 7651,
+    "newNodeIds": [7651],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 836,
+    "replacementRootId": 7652,
+    "newNodeIds": [7652],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 838,
+    "replacementRootId": 7653,
+    "newNodeIds": [7653],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 839,
+    "replacementRootId": 7654,
+    "newNodeIds": [7654],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 843,
+    "replacementRootId": 7655,
+    "newNodeIds": [7655],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 860,
+    "replacementRootId": 7656,
+    "newNodeIds": [7656],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 862,
+    "replacementRootId": 7657,
+    "newNodeIds": [7657],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 863,
+    "replacementRootId": 7658,
+    "newNodeIds": [7658],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 867,
+    "replacementRootId": 7659,
+    "newNodeIds": [7659],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 884,
+    "replacementRootId": 7660,
+    "newNodeIds": [7660],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 886,
+    "replacementRootId": 7661,
+    "newNodeIds": [7661],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 887,
+    "replacementRootId": 7662,
+    "newNodeIds": [7662],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 891,
+    "replacementRootId": 7663,
+    "newNodeIds": [7663],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 911,
+    "replacementRootId": 7664,
+    "newNodeIds": [7664],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 913,
+    "replacementRootId": 7665,
+    "newNodeIds": [7665],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 914,
+    "replacementRootId": 7666,
+    "newNodeIds": [7666],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 918,
+    "replacementRootId": 7667,
+    "newNodeIds": [7667],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 935,
+    "replacementRootId": 7668,
+    "newNodeIds": [7668],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 937,
+    "replacementRootId": 7669,
+    "newNodeIds": [7669],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 938,
+    "replacementRootId": 7670,
+    "newNodeIds": [7670],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 942,
+    "replacementRootId": 7671,
+    "newNodeIds": [7671],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 969,
+    "replacementRootId": 7672,
+    "newNodeIds": [7672],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 971,
+    "replacementRootId": 7673,
+    "newNodeIds": [7673],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 972,
+    "replacementRootId": 7674,
+    "newNodeIds": [7674],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 976,
+    "replacementRootId": 7675,
+    "newNodeIds": [7675],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 993,
+    "replacementRootId": 7676,
+    "newNodeIds": [7676],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 995,
+    "replacementRootId": 7677,
+    "newNodeIds": [7677],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 996,
+    "replacementRootId": 7678,
+    "newNodeIds": [7678],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1000,
+    "replacementRootId": 7679,
+    "newNodeIds": [7679],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1020,
+    "replacementRootId": 7680,
+    "newNodeIds": [7680],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1022,
+    "replacementRootId": 7681,
+    "newNodeIds": [7681],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1023,
+    "replacementRootId": 7682,
+    "newNodeIds": [7682],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1027,
+    "replacementRootId": 7683,
+    "newNodeIds": [7683],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1039,
+    "replacementRootId": 7684,
+    "newNodeIds": [7684],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1041,
+    "replacementRootId": 7685,
+    "newNodeIds": [7685],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1042,
+    "replacementRootId": 7686,
+    "newNodeIds": [7686],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1046,
+    "replacementRootId": 7687,
+    "newNodeIds": [7687],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1173,
+    "replacementRootId": 7690,
+    "newNodeIds": [7688, 7689, 7690],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "NativePtr.read"
+  },
+  {
+    "originalNodeId": 1198,
+    "replacementRootId": 7691,
+    "newNodeIds": [7691],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1200,
+    "replacementRootId": 7692,
+    "newNodeIds": [7692],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1201,
+    "replacementRootId": 7693,
+    "newNodeIds": [7693],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1205,
+    "replacementRootId": 7694,
+    "newNodeIds": [7694],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1206,
+    "replacementRootId": 7696,
+    "newNodeIds": [7695, 1197, 7696],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "Match"
+  },
+  {
+    "originalNodeId": 1224,
+    "replacementRootId": 7697,
+    "newNodeIds": [7697],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1226,
+    "replacementRootId": 7698,
+    "newNodeIds": [7698],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1227,
+    "replacementRootId": 7699,
+    "newNodeIds": [7699],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1231,
+    "replacementRootId": 7700,
+    "newNodeIds": [7700],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1254,
+    "replacementRootId": 7701,
+    "newNodeIds": [7701],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1256,
+    "replacementRootId": 7702,
+    "newNodeIds": [7702],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1257,
+    "replacementRootId": 7703,
+    "newNodeIds": [7703],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1261,
+    "replacementRootId": 7704,
+    "newNodeIds": [7704],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1284,
+    "replacementRootId": 7705,
+    "newNodeIds": [7705],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1286,
+    "replacementRootId": 7706,
+    "newNodeIds": [7706],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1287,
+    "replacementRootId": 7707,
+    "newNodeIds": [7707],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1291,
+    "replacementRootId": 7708,
+    "newNodeIds": [7708],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1314,
+    "replacementRootId": 7709,
+    "newNodeIds": [7709],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1316,
+    "replacementRootId": 7710,
+    "newNodeIds": [7710],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1317,
+    "replacementRootId": 7711,
+    "newNodeIds": [7711],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1321,
+    "replacementRootId": 7712,
+    "newNodeIds": [7712],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1341,
+    "replacementRootId": 7713,
+    "newNodeIds": [7713],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1343,
+    "replacementRootId": 7714,
+    "newNodeIds": [7714],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1344,
+    "replacementRootId": 7715,
+    "newNodeIds": [7715],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1348,
+    "replacementRootId": 7716,
+    "newNodeIds": [7716],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1368,
+    "replacementRootId": 7717,
+    "newNodeIds": [7717],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1370,
+    "replacementRootId": 7718,
+    "newNodeIds": [7718],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1371,
+    "replacementRootId": 7719,
+    "newNodeIds": [7719],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1375,
+    "replacementRootId": 7720,
+    "newNodeIds": [7720],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1392,
+    "replacementRootId": 7721,
+    "newNodeIds": [7721],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1394,
+    "replacementRootId": 7722,
+    "newNodeIds": [7722],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1395,
+    "replacementRootId": 7723,
+    "newNodeIds": [7723],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1399,
+    "replacementRootId": 7724,
+    "newNodeIds": [7724],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1416,
+    "replacementRootId": 7725,
+    "newNodeIds": [7725],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1418,
+    "replacementRootId": 7726,
+    "newNodeIds": [7726],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1419,
+    "replacementRootId": 7727,
+    "newNodeIds": [7727],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1423,
+    "replacementRootId": 7728,
+    "newNodeIds": [7728],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1446,
+    "replacementRootId": 7729,
+    "newNodeIds": [7729],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1448,
+    "replacementRootId": 7730,
+    "newNodeIds": [7730],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1449,
+    "replacementRootId": 7731,
+    "newNodeIds": [7731],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1453,
+    "replacementRootId": 7732,
+    "newNodeIds": [7732],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1476,
+    "replacementRootId": 7733,
+    "newNodeIds": [7733],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1478,
+    "replacementRootId": 7734,
+    "newNodeIds": [7734],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1479,
+    "replacementRootId": 7735,
+    "newNodeIds": [7735],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1483,
+    "replacementRootId": 7736,
+    "newNodeIds": [7736],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1500,
+    "replacementRootId": 7737,
+    "newNodeIds": [7737],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1502,
+    "replacementRootId": 7738,
+    "newNodeIds": [7738],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1503,
+    "replacementRootId": 7739,
+    "newNodeIds": [7739],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1507,
+    "replacementRootId": 7740,
+    "newNodeIds": [7740],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1524,
+    "replacementRootId": 7741,
+    "newNodeIds": [7741],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1526,
+    "replacementRootId": 7742,
+    "newNodeIds": [7742],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1527,
+    "replacementRootId": 7743,
+    "newNodeIds": [7743],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1531,
+    "replacementRootId": 7744,
+    "newNodeIds": [7744],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1532,
+    "replacementRootId": 7746,
+    "newNodeIds": [7745, 1523, 7746],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "Match"
+  },
+  {
+    "originalNodeId": 1547,
+    "replacementRootId": 7747,
+    "newNodeIds": [7747],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1549,
+    "replacementRootId": 7748,
+    "newNodeIds": [7748],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1550,
+    "replacementRootId": 7749,
+    "newNodeIds": [7749],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1554,
+    "replacementRootId": 7750,
+    "newNodeIds": [7750],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1555,
+    "replacementRootId": 7752,
+    "newNodeIds": [7751, 1546, 7752],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "Match"
+  },
+  {
+    "originalNodeId": 1570,
+    "replacementRootId": 7753,
+    "newNodeIds": [7753],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1572,
+    "replacementRootId": 7754,
+    "newNodeIds": [7754],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1573,
+    "replacementRootId": 7755,
+    "newNodeIds": [7755],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1577,
+    "replacementRootId": 7756,
+    "newNodeIds": [7756],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1578,
+    "replacementRootId": 7758,
+    "newNodeIds": [7757, 1569, 7758],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "Match"
+  },
+  {
+    "originalNodeId": 1613,
+    "replacementRootId": 7759,
+    "newNodeIds": [7759],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1615,
+    "replacementRootId": 7760,
+    "newNodeIds": [7760],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1616,
+    "replacementRootId": 7761,
+    "newNodeIds": [7761],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1620,
+    "replacementRootId": 7762,
+    "newNodeIds": [7762],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1621,
+    "replacementRootId": 7764,
+    "newNodeIds": [7763, 1612, 7764],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "Match"
+  },
+  {
+    "originalNodeId": 1633,
+    "replacementRootId": 7765,
+    "newNodeIds": [7765],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1635,
+    "replacementRootId": 7766,
+    "newNodeIds": [7766],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1636,
+    "replacementRootId": 7767,
+    "newNodeIds": [7767],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1640,
+    "replacementRootId": 7768,
+    "newNodeIds": [7768],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1641,
+    "replacementRootId": 7770,
+    "newNodeIds": [7769, 1632, 7770],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "Match"
+  },
+  {
+    "originalNodeId": 1653,
+    "replacementRootId": 7771,
+    "newNodeIds": [7771],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1655,
+    "replacementRootId": 7772,
+    "newNodeIds": [7772],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1656,
+    "replacementRootId": 7773,
+    "newNodeIds": [7773],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1660,
+    "replacementRootId": 7774,
+    "newNodeIds": [7774],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1661,
+    "replacementRootId": 7776,
+    "newNodeIds": [7775, 1652, 7776],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "Match"
+  },
+  {
+    "originalNodeId": 1802,
+    "replacementRootId": 7779,
+    "newNodeIds": [7777, 7778, 7779],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "NativePtr.read"
+  },
+  {
+    "originalNodeId": 1824,
+    "replacementRootId": 7780,
+    "newNodeIds": [7780],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1826,
+    "replacementRootId": 7781,
+    "newNodeIds": [7781],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1827,
+    "replacementRootId": 7782,
+    "newNodeIds": [7782],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1831,
+    "replacementRootId": 7783,
+    "newNodeIds": [7783],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1857,
+    "replacementRootId": 7784,
+    "newNodeIds": [7784],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1859,
+    "replacementRootId": 7785,
+    "newNodeIds": [7785],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1860,
+    "replacementRootId": 7786,
+    "newNodeIds": [7786],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1864,
+    "replacementRootId": 7787,
+    "newNodeIds": [7787],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1887,
+    "replacementRootId": 7788,
+    "newNodeIds": [7788],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1889,
+    "replacementRootId": 7789,
+    "newNodeIds": [7789],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1890,
+    "replacementRootId": 7790,
+    "newNodeIds": [7790],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1894,
+    "replacementRootId": 7791,
+    "newNodeIds": [7791],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1917,
+    "replacementRootId": 7792,
+    "newNodeIds": [7792],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1919,
+    "replacementRootId": 7793,
+    "newNodeIds": [7793],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1920,
+    "replacementRootId": 7794,
+    "newNodeIds": [7794],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1924,
+    "replacementRootId": 7795,
+    "newNodeIds": [7795],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1947,
+    "replacementRootId": 7796,
+    "newNodeIds": [7796],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1949,
+    "replacementRootId": 7797,
+    "newNodeIds": [7797],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1950,
+    "replacementRootId": 7798,
+    "newNodeIds": [7798],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1954,
+    "replacementRootId": 7799,
+    "newNodeIds": [7799],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1977,
+    "replacementRootId": 7800,
+    "newNodeIds": [7800],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1979,
+    "replacementRootId": 7801,
+    "newNodeIds": [7801],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1980,
+    "replacementRootId": 7802,
+    "newNodeIds": [7802],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 1984,
+    "replacementRootId": 7803,
+    "newNodeIds": [7803],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2010,
+    "replacementRootId": 7804,
+    "newNodeIds": [7804],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2012,
+    "replacementRootId": 7805,
+    "newNodeIds": [7805],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2013,
+    "replacementRootId": 7806,
+    "newNodeIds": [7806],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2017,
+    "replacementRootId": 7807,
+    "newNodeIds": [7807],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2043,
+    "replacementRootId": 7808,
+    "newNodeIds": [7808],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2045,
+    "replacementRootId": 7809,
+    "newNodeIds": [7809],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2046,
+    "replacementRootId": 7810,
+    "newNodeIds": [7810],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2050,
+    "replacementRootId": 7811,
+    "newNodeIds": [7811],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2082,
+    "replacementRootId": 7812,
+    "newNodeIds": [7812],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2084,
+    "replacementRootId": 7813,
+    "newNodeIds": [7813],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2085,
+    "replacementRootId": 7814,
+    "newNodeIds": [7814],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2089,
+    "replacementRootId": 7815,
+    "newNodeIds": [7815],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2121,
+    "replacementRootId": 7816,
+    "newNodeIds": [7816],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2123,
+    "replacementRootId": 7817,
+    "newNodeIds": [7817],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2124,
+    "replacementRootId": 7818,
+    "newNodeIds": [7818],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2128,
+    "replacementRootId": 7819,
+    "newNodeIds": [7819],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2151,
+    "replacementRootId": 7820,
+    "newNodeIds": [7820],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2153,
+    "replacementRootId": 7821,
+    "newNodeIds": [7821],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2154,
+    "replacementRootId": 7822,
+    "newNodeIds": [7822],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2158,
+    "replacementRootId": 7823,
+    "newNodeIds": [7823],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2181,
+    "replacementRootId": 7824,
+    "newNodeIds": [7824],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2183,
+    "replacementRootId": 7825,
+    "newNodeIds": [7825],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2184,
+    "replacementRootId": 7826,
+    "newNodeIds": [7826],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2188,
+    "replacementRootId": 7827,
+    "newNodeIds": [7827],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2217,
+    "replacementRootId": 7828,
+    "newNodeIds": [7828],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2219,
+    "replacementRootId": 7829,
+    "newNodeIds": [7829],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2220,
+    "replacementRootId": 7830,
+    "newNodeIds": [7830],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2224,
+    "replacementRootId": 7831,
+    "newNodeIds": [7831],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2253,
+    "replacementRootId": 7832,
+    "newNodeIds": [7832],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2255,
+    "replacementRootId": 7833,
+    "newNodeIds": [7833],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2256,
+    "replacementRootId": 7834,
+    "newNodeIds": [7834],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2260,
+    "replacementRootId": 7835,
+    "newNodeIds": [7835],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2280,
+    "replacementRootId": 7836,
+    "newNodeIds": [7836],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2282,
+    "replacementRootId": 7837,
+    "newNodeIds": [7837],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2283,
+    "replacementRootId": 7838,
+    "newNodeIds": [7838],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2287,
+    "replacementRootId": 7839,
+    "newNodeIds": [7839],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2310,
+    "replacementRootId": 7840,
+    "newNodeIds": [7840],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2312,
+    "replacementRootId": 7841,
+    "newNodeIds": [7841],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2313,
+    "replacementRootId": 7842,
+    "newNodeIds": [7842],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2317,
+    "replacementRootId": 7843,
+    "newNodeIds": [7843],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2337,
+    "replacementRootId": 7844,
+    "newNodeIds": [7844],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2339,
+    "replacementRootId": 7845,
+    "newNodeIds": [7845],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2340,
+    "replacementRootId": 7846,
+    "newNodeIds": [7846],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2344,
+    "replacementRootId": 7847,
+    "newNodeIds": [7847],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2367,
+    "replacementRootId": 7848,
+    "newNodeIds": [7848],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2369,
+    "replacementRootId": 7849,
+    "newNodeIds": [7849],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2370,
+    "replacementRootId": 7850,
+    "newNodeIds": [7850],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2374,
+    "replacementRootId": 7851,
+    "newNodeIds": [7851],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2468,
+    "replacementRootId": 7854,
+    "newNodeIds": [7852, 7853, 7854],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "NativePtr.read"
+  },
+  {
+    "originalNodeId": 2491,
+    "replacementRootId": 7855,
+    "newNodeIds": [7855],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2493,
+    "replacementRootId": 7856,
+    "newNodeIds": [7856],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2494,
+    "replacementRootId": 7857,
+    "newNodeIds": [7857],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2498,
+    "replacementRootId": 7858,
+    "newNodeIds": [7858],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2515,
+    "replacementRootId": 7859,
+    "newNodeIds": [7859],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2517,
+    "replacementRootId": 7860,
+    "newNodeIds": [7860],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2518,
+    "replacementRootId": 7861,
+    "newNodeIds": [7861],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2522,
+    "replacementRootId": 7862,
+    "newNodeIds": [7862],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2539,
+    "replacementRootId": 7863,
+    "newNodeIds": [7863],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2541,
+    "replacementRootId": 7864,
+    "newNodeIds": [7864],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2542,
+    "replacementRootId": 7865,
+    "newNodeIds": [7865],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2546,
+    "replacementRootId": 7866,
+    "newNodeIds": [7866],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2560,
+    "replacementRootId": 7867,
+    "newNodeIds": [7867],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2562,
+    "replacementRootId": 7868,
+    "newNodeIds": [7868],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2563,
+    "replacementRootId": 7869,
+    "newNodeIds": [7869],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2567,
+    "replacementRootId": 7870,
+    "newNodeIds": [7870],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2568,
+    "replacementRootId": 7872,
+    "newNodeIds": [7871, 2559, 7872],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "Match"
+  },
+  {
+    "originalNodeId": 2589,
+    "replacementRootId": 7873,
+    "newNodeIds": [7873],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2591,
+    "replacementRootId": 7874,
+    "newNodeIds": [7874],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2592,
+    "replacementRootId": 7875,
+    "newNodeIds": [7875],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2596,
+    "replacementRootId": 7876,
+    "newNodeIds": [7876],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2620,
+    "replacementRootId": 7877,
+    "newNodeIds": [7877],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2622,
+    "replacementRootId": 7878,
+    "newNodeIds": [7878],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2623,
+    "replacementRootId": 7879,
+    "newNodeIds": [7879],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2627,
+    "replacementRootId": 7880,
+    "newNodeIds": [7880],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2644,
+    "replacementRootId": 7881,
+    "newNodeIds": [7881],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2646,
+    "replacementRootId": 7882,
+    "newNodeIds": [7882],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2647,
+    "replacementRootId": 7883,
+    "newNodeIds": [7883],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2651,
+    "replacementRootId": 7884,
+    "newNodeIds": [7884],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2682,
+    "replacementRootId": 7885,
+    "newNodeIds": [7885],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2684,
+    "replacementRootId": 7886,
+    "newNodeIds": [7886],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2685,
+    "replacementRootId": 7887,
+    "newNodeIds": [7887],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2689,
+    "replacementRootId": 7888,
+    "newNodeIds": [7888],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2713,
+    "replacementRootId": 7889,
+    "newNodeIds": [7889],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2715,
+    "replacementRootId": 7890,
+    "newNodeIds": [7890],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2716,
+    "replacementRootId": 7891,
+    "newNodeIds": [7891],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2720,
+    "replacementRootId": 7892,
+    "newNodeIds": [7892],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2738,
+    "replacementRootId": 7893,
+    "newNodeIds": [7893],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2740,
+    "replacementRootId": 7894,
+    "newNodeIds": [7894],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2741,
+    "replacementRootId": 7895,
+    "newNodeIds": [7895],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2745,
+    "replacementRootId": 7896,
+    "newNodeIds": [7896],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2746,
+    "replacementRootId": 7898,
+    "newNodeIds": [7897, 2737, 7898],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "Match"
+  },
+  {
+    "originalNodeId": 2767,
+    "replacementRootId": 7899,
+    "newNodeIds": [7899],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2769,
+    "replacementRootId": 7900,
+    "newNodeIds": [7900],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2770,
+    "replacementRootId": 7901,
+    "newNodeIds": [7901],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2774,
+    "replacementRootId": 7902,
+    "newNodeIds": [7902],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2791,
+    "replacementRootId": 7903,
+    "newNodeIds": [7903],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2793,
+    "replacementRootId": 7904,
+    "newNodeIds": [7904],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2794,
+    "replacementRootId": 7905,
+    "newNodeIds": [7905],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2798,
+    "replacementRootId": 7906,
+    "newNodeIds": [7906],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2900,
+    "replacementRootId": 7909,
+    "newNodeIds": [7907, 7908, 7909],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "NativePtr.read"
+  },
+  {
+    "originalNodeId": 2919,
+    "replacementRootId": 7910,
+    "newNodeIds": [7910],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2921,
+    "replacementRootId": 7911,
+    "newNodeIds": [7911],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2922,
+    "replacementRootId": 7912,
+    "newNodeIds": [7912],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2926,
+    "replacementRootId": 7913,
+    "newNodeIds": [7913],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2946,
+    "replacementRootId": 7914,
+    "newNodeIds": [7914],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2948,
+    "replacementRootId": 7915,
+    "newNodeIds": [7915],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2949,
+    "replacementRootId": 7916,
+    "newNodeIds": [7916],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2953,
+    "replacementRootId": 7917,
+    "newNodeIds": [7917],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2982,
+    "replacementRootId": 7918,
+    "newNodeIds": [7918],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2984,
+    "replacementRootId": 7919,
+    "newNodeIds": [7919],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2985,
+    "replacementRootId": 7920,
+    "newNodeIds": [7920],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 2989,
+    "replacementRootId": 7921,
+    "newNodeIds": [7921],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3009,
+    "replacementRootId": 7922,
+    "newNodeIds": [7922],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3011,
+    "replacementRootId": 7923,
+    "newNodeIds": [7923],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3012,
+    "replacementRootId": 7924,
+    "newNodeIds": [7924],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3016,
+    "replacementRootId": 7925,
+    "newNodeIds": [7925],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3039,
+    "replacementRootId": 7926,
+    "newNodeIds": [7926],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3041,
+    "replacementRootId": 7927,
+    "newNodeIds": [7927],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3042,
+    "replacementRootId": 7928,
+    "newNodeIds": [7928],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3046,
+    "replacementRootId": 7929,
+    "newNodeIds": [7929],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3069,
+    "replacementRootId": 7930,
+    "newNodeIds": [7930],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3071,
+    "replacementRootId": 7931,
+    "newNodeIds": [7931],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3072,
+    "replacementRootId": 7932,
+    "newNodeIds": [7932],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3076,
+    "replacementRootId": 7933,
+    "newNodeIds": [7933],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3102,
+    "replacementRootId": 7934,
+    "newNodeIds": [7934],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3104,
+    "replacementRootId": 7935,
+    "newNodeIds": [7935],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3105,
+    "replacementRootId": 7936,
+    "newNodeIds": [7936],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3109,
+    "replacementRootId": 7937,
+    "newNodeIds": [7937],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3126,
+    "replacementRootId": 7938,
+    "newNodeIds": [7938],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3128,
+    "replacementRootId": 7939,
+    "newNodeIds": [7939],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3129,
+    "replacementRootId": 7940,
+    "newNodeIds": [7940],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3133,
+    "replacementRootId": 7941,
+    "newNodeIds": [7941],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3150,
+    "replacementRootId": 7942,
+    "newNodeIds": [7942],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3152,
+    "replacementRootId": 7943,
+    "newNodeIds": [7943],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3153,
+    "replacementRootId": 7944,
+    "newNodeIds": [7944],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3157,
+    "replacementRootId": 7945,
+    "newNodeIds": [7945],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3177,
+    "replacementRootId": 7946,
+    "newNodeIds": [7946],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3179,
+    "replacementRootId": 7947,
+    "newNodeIds": [7947],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3180,
+    "replacementRootId": 7948,
+    "newNodeIds": [7948],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3184,
+    "replacementRootId": 7949,
+    "newNodeIds": [7949],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3204,
+    "replacementRootId": 7950,
+    "newNodeIds": [7950],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3206,
+    "replacementRootId": 7951,
+    "newNodeIds": [7951],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3207,
+    "replacementRootId": 7952,
+    "newNodeIds": [7952],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3211,
+    "replacementRootId": 7953,
+    "newNodeIds": [7953],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3231,
+    "replacementRootId": 7954,
+    "newNodeIds": [7954],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3233,
+    "replacementRootId": 7955,
+    "newNodeIds": [7955],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3234,
+    "replacementRootId": 7956,
+    "newNodeIds": [7956],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3238,
+    "replacementRootId": 7957,
+    "newNodeIds": [7957],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3258,
+    "replacementRootId": 7958,
+    "newNodeIds": [7958],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3260,
+    "replacementRootId": 7959,
+    "newNodeIds": [7959],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3261,
+    "replacementRootId": 7960,
+    "newNodeIds": [7960],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3265,
+    "replacementRootId": 7961,
+    "newNodeIds": [7961],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3292,
+    "replacementRootId": 7962,
+    "newNodeIds": [7962],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3294,
+    "replacementRootId": 7963,
+    "newNodeIds": [7963],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3295,
+    "replacementRootId": 7964,
+    "newNodeIds": [7964],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3299,
+    "replacementRootId": 7965,
+    "newNodeIds": [7965],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3322,
+    "replacementRootId": 7966,
+    "newNodeIds": [7966],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3324,
+    "replacementRootId": 7967,
+    "newNodeIds": [7967],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3325,
+    "replacementRootId": 7968,
+    "newNodeIds": [7968],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3329,
+    "replacementRootId": 7969,
+    "newNodeIds": [7969],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3412,
+    "replacementRootId": 7972,
+    "newNodeIds": [7970, 7971, 7972],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "NativePtr.read"
+  },
+  {
+    "originalNodeId": 3425,
+    "replacementRootId": 7973,
+    "newNodeIds": [7973],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3427,
+    "replacementRootId": 7974,
+    "newNodeIds": [7974],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3428,
+    "replacementRootId": 7975,
+    "newNodeIds": [7975],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3432,
+    "replacementRootId": 7976,
+    "newNodeIds": [7976],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3433,
+    "replacementRootId": 7978,
+    "newNodeIds": [7977, 3424, 7978],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "Match"
+  },
+  {
+    "originalNodeId": 3448,
+    "replacementRootId": 7979,
+    "newNodeIds": [7979],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3450,
+    "replacementRootId": 7980,
+    "newNodeIds": [7980],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3451,
+    "replacementRootId": 7981,
+    "newNodeIds": [7981],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3455,
+    "replacementRootId": 7982,
+    "newNodeIds": [7982],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3456,
+    "replacementRootId": 7984,
+    "newNodeIds": [7983, 3447, 7984],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "Match"
+  },
+  {
+    "originalNodeId": 3468,
+    "replacementRootId": 7985,
+    "newNodeIds": [7985],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3470,
+    "replacementRootId": 7986,
+    "newNodeIds": [7986],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3471,
+    "replacementRootId": 7987,
+    "newNodeIds": [7987],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3475,
+    "replacementRootId": 7988,
+    "newNodeIds": [7988],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3476,
+    "replacementRootId": 7990,
+    "newNodeIds": [7989, 3467, 7990],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "Match"
+  },
+  {
+    "originalNodeId": 3491,
+    "replacementRootId": 7991,
+    "newNodeIds": [7991],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3493,
+    "replacementRootId": 7992,
+    "newNodeIds": [7992],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3494,
+    "replacementRootId": 7993,
+    "newNodeIds": [7993],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3498,
+    "replacementRootId": 7994,
+    "newNodeIds": [7994],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3499,
+    "replacementRootId": 7996,
+    "newNodeIds": [7995, 3490, 7996],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "Match"
+  },
+  {
+    "originalNodeId": 3567,
+    "replacementRootId": 7997,
+    "newNodeIds": [7997],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3569,
+    "replacementRootId": 7998,
+    "newNodeIds": [7998],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3570,
+    "replacementRootId": 7999,
+    "newNodeIds": [7999],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3574,
+    "replacementRootId": 8000,
+    "newNodeIds": [8000],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3575,
+    "replacementRootId": 8002,
+    "newNodeIds": [8001, 3566, 8002],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "Match"
+  },
+  {
+    "originalNodeId": 3601,
+    "replacementRootId": 8003,
+    "newNodeIds": [8003],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3603,
+    "replacementRootId": 8004,
+    "newNodeIds": [8004],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3604,
+    "replacementRootId": 8005,
+    "newNodeIds": [8005],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3608,
+    "replacementRootId": 8006,
+    "newNodeIds": [8006],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3609,
+    "replacementRootId": 8008,
+    "newNodeIds": [8007, 3600, 8008],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "Match"
+  },
+  {
+    "originalNodeId": 3641,
+    "replacementRootId": 8011,
+    "newNodeIds": [8009, 8010, 8011],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "NativePtr.read"
+  },
+  {
+    "originalNodeId": 3654,
+    "replacementRootId": 8012,
+    "newNodeIds": [8012],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3656,
+    "replacementRootId": 8013,
+    "newNodeIds": [8013],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3657,
+    "replacementRootId": 8014,
+    "newNodeIds": [8014],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3661,
+    "replacementRootId": 8015,
+    "newNodeIds": [8015],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3662,
+    "replacementRootId": 8017,
+    "newNodeIds": [8016, 3653, 8017],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "Match"
+  },
+  {
+    "originalNodeId": 3677,
+    "replacementRootId": 8018,
+    "newNodeIds": [8018],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3679,
+    "replacementRootId": 8019,
+    "newNodeIds": [8019],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3680,
+    "replacementRootId": 8020,
+    "newNodeIds": [8020],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3684,
+    "replacementRootId": 8021,
+    "newNodeIds": [8021],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3698,
+    "replacementRootId": 8022,
+    "newNodeIds": [8022],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3700,
+    "replacementRootId": 8023,
+    "newNodeIds": [8023],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3701,
+    "replacementRootId": 8024,
+    "newNodeIds": [8024],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3705,
+    "replacementRootId": 8025,
+    "newNodeIds": [8025],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3706,
+    "replacementRootId": 8027,
+    "newNodeIds": [8026, 3697, 8027],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "Match"
+  },
+  {
+    "originalNodeId": 3715,
+    "replacementRootId": 8028,
+    "newNodeIds": [8028],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3717,
+    "replacementRootId": 8029,
+    "newNodeIds": [8029],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3718,
+    "replacementRootId": 8030,
+    "newNodeIds": [8030],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3722,
+    "replacementRootId": 8031,
+    "newNodeIds": [8031],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3723,
+    "replacementRootId": 8033,
+    "newNodeIds": [8032, 3714, 8033],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "Match"
+  },
+  {
+    "originalNodeId": 3781,
+    "replacementRootId": 8034,
+    "newNodeIds": [8034],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "Lambda"
+  },
+  {
+    "originalNodeId": 3929,
+    "replacementRootId": 8035,
+    "newNodeIds": [8035],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3930,
+    "replacementRootId": 8036,
+    "newNodeIds": [8036],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3931,
+    "replacementRootId": 8037,
+    "newNodeIds": [8037],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3932,
+    "replacementRootId": 8038,
+    "newNodeIds": [8038],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3933,
+    "replacementRootId": 8039,
+    "newNodeIds": [8039],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3934,
+    "replacementRootId": 8040,
+    "newNodeIds": [8040],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3935,
+    "replacementRootId": 8041,
+    "newNodeIds": [8041],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3942,
+    "replacementRootId": 8042,
+    "newNodeIds": [8042],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3943,
+    "replacementRootId": 8043,
+    "newNodeIds": [8043],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3944,
+    "replacementRootId": 8044,
+    "newNodeIds": [8044],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3992,
+    "replacementRootId": 8045,
+    "newNodeIds": [8045],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3993,
+    "replacementRootId": 8046,
+    "newNodeIds": [8046],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 3995,
+    "replacementRootId": 8047,
+    "newNodeIds": [8047],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 4111,
+    "replacementRootId": 8048,
+    "newNodeIds": [8048],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 4112,
+    "replacementRootId": 8049,
+    "newNodeIds": [8049],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 4113,
+    "replacementRootId": 8050,
+    "newNodeIds": [8050],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 4114,
+    "replacementRootId": 8051,
+    "newNodeIds": [8051],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 4115,
+    "replacementRootId": 8052,
+    "newNodeIds": [8052],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 4116,
+    "replacementRootId": 8053,
+    "newNodeIds": [8053],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 4117,
+    "replacementRootId": 8054,
+    "newNodeIds": [8054],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 4124,
+    "replacementRootId": 8055,
+    "newNodeIds": [8055],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 4125,
+    "replacementRootId": 8056,
+    "newNodeIds": [8056],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 4126,
+    "replacementRootId": 8057,
+    "newNodeIds": [8057],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 4168,
+    "replacementRootId": 8058,
+    "newNodeIds": [8058],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 5782,
+    "replacementRootId": 8060,
+    "newNodeIds": [8059, 8060],
+    "newNodeCount": 2,
+    "elaborationKind": "Baker",
+    "elaborationSource": "NativePtr.stackalloc"
+  },
+  {
+    "originalNodeId": 5787,
+    "replacementRootId": 8062,
+    "newNodeIds": [8061, 8062],
+    "newNodeCount": 2,
+    "elaborationKind": "Baker",
+    "elaborationSource": "NativePtr.stackalloc"
+  },
+  {
+    "originalNodeId": 5792,
+    "replacementRootId": 8064,
+    "newNodeIds": [8063, 8064],
+    "newNodeCount": 2,
+    "elaborationKind": "Baker",
+    "elaborationSource": "NativePtr.stackalloc"
+  },
+  {
+    "originalNodeId": 6060,
+    "replacementRootId": 8066,
+    "newNodeIds": [8065, 8066],
+    "newNodeCount": 2,
+    "elaborationKind": "Baker",
+    "elaborationSource": "NativePtr.stackalloc"
+  },
+  {
+    "originalNodeId": 6065,
+    "replacementRootId": 8068,
+    "newNodeIds": [8067, 8068],
+    "newNodeCount": 2,
+    "elaborationKind": "Baker",
+    "elaborationSource": "NativePtr.stackalloc"
+  },
+  {
+    "originalNodeId": 6070,
+    "replacementRootId": 8070,
+    "newNodeIds": [8069, 8070],
+    "newNodeCount": 2,
+    "elaborationKind": "Baker",
+    "elaborationSource": "NativePtr.stackalloc"
+  },
+  {
+    "originalNodeId": 6075,
+    "replacementRootId": 8072,
+    "newNodeIds": [8071, 8072],
+    "newNodeCount": 2,
+    "elaborationKind": "Baker",
+    "elaborationSource": "NativePtr.stackalloc"
+  },
+  {
+    "originalNodeId": 6080,
+    "replacementRootId": 8074,
+    "newNodeIds": [8073, 8074],
+    "newNodeCount": 2,
+    "elaborationKind": "Baker",
+    "elaborationSource": "NativePtr.stackalloc"
+  },
+  {
+    "originalNodeId": 6085,
+    "replacementRootId": 8076,
+    "newNodeIds": [8075, 8076],
+    "newNodeCount": 2,
+    "elaborationKind": "Baker",
+    "elaborationSource": "NativePtr.stackalloc"
+  },
+  {
+    "originalNodeId": 6090,
+    "replacementRootId": 8078,
+    "newNodeIds": [8077, 8078],
+    "newNodeCount": 2,
+    "elaborationKind": "Baker",
+    "elaborationSource": "NativePtr.stackalloc"
+  },
+  {
+    "originalNodeId": 6095,
+    "replacementRootId": 8080,
+    "newNodeIds": [8079, 8080],
+    "newNodeCount": 2,
+    "elaborationKind": "Baker",
+    "elaborationSource": "NativePtr.stackalloc"
+  },
+  {
+    "originalNodeId": 6100,
+    "replacementRootId": 8082,
+    "newNodeIds": [8081, 8082],
+    "newNodeCount": 2,
+    "elaborationKind": "Baker",
+    "elaborationSource": "NativePtr.stackalloc"
+  },
+  {
+    "originalNodeId": 6293,
+    "replacementRootId": 8083,
+    "newNodeIds": [8083],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 6296,
+    "replacementRootId": 8084,
+    "newNodeIds": [8084],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 6363,
+    "replacementRootId": 8085,
+    "newNodeIds": [8085],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 6430,
+    "replacementRootId": 8087,
+    "newNodeIds": [8086, 6389, 8087],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "Match"
+  },
+  {
+    "originalNodeId": 6465,
+    "replacementRootId": 8089,
+    "newNodeIds": [8088, 8089],
+    "newNodeCount": 2,
+    "elaborationKind": "Baker",
+    "elaborationSource": "NativePtr.stackalloc"
+  },
+  {
+    "originalNodeId": 6555,
+    "replacementRootId": 8091,
+    "newNodeIds": [8090, 6518, 8091],
+    "newNodeCount": 3,
+    "elaborationKind": "Baker",
+    "elaborationSource": "Match"
+  },
+  {
+    "originalNodeId": 6598,
+    "replacementRootId": 8093,
+    "newNodeIds": [8092, 8093],
+    "newNodeCount": 2,
+    "elaborationKind": "Baker",
+    "elaborationSource": "NativePtr.stackalloc"
+  },
+  {
+    "originalNodeId": 6732,
+    "replacementRootId": 8094,
+    "newNodeIds": [8094],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 6735,
+    "replacementRootId": 8095,
+    "newNodeIds": [8095],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 6851,
+    "replacementRootId": 8096,
+    "newNodeIds": [8096],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 6853,
+    "replacementRootId": 8097,
+    "newNodeIds": [8097],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 7172,
+    "replacementRootId": 8099,
+    "newNodeIds": [8098, 8099],
+    "newNodeCount": 2,
+    "elaborationKind": "Baker",
+    "elaborationSource": "NativePtr.stackalloc"
+  },
+  {
+    "originalNodeId": 7206,
+    "replacementRootId": 8101,
+    "newNodeIds": [8100, 8101],
+    "newNodeCount": 2,
+    "elaborationKind": "Baker",
+    "elaborationSource": "NativePtr.stackalloc"
+  },
+  {
+    "originalNodeId": 7260,
+    "replacementRootId": 8103,
+    "newNodeIds": [8102, 8103],
+    "newNodeCount": 2,
+    "elaborationKind": "Baker",
+    "elaborationSource": "NativePtr.stackalloc"
+  },
+  {
+    "originalNodeId": 7439,
+    "replacementRootId": 8104,
+    "newNodeIds": [8104],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  },
+  {
+    "originalNodeId": 7441,
+    "replacementRootId": 8105,
+    "newNodeIds": [8105],
+    "newNodeCount": 1,
+    "elaborationKind": "Baker",
+    "elaborationSource": "UnionCase"
+  }
+  ],
+  "newNodes": [
+    {"id": 7629, "kind": "Literal (Int (0L, NTUint (Resolved Pointer)))"},
+    {"id": 7630, "kind": "Intrinsic { Module = MemRef\n            Operation ..."},
+    {"id": 7631, "kind": "Application (NodeId 7630, [NodeId 663; NodeId 7629..."},
+    {"id": 7632, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7633, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 687), None)"},
+    {"id": 7634, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7635, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 692), None)"},
+    {"id": 7636, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7637, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 711), None)"},
+    {"id": 7638, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7639, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 716), None)"},
+    {"id": 7640, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7641, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 741), None)"},
+    {"id": 7642, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7643, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 746), None)"},
+    {"id": 7644, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7645, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 771), None)"},
+    {"id": 7646, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7647, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 776), None)"},
+    {"id": 7648, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7649, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 804), None)"},
+    {"id": 7650, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7651, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 809), None)"},
+    {"id": 7652, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7653, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 837), None)"},
+    {"id": 7654, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7655, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 842), None)"},
+    {"id": 7656, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7657, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 861), None)"},
+    {"id": 7658, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7659, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 866), None)"},
+    {"id": 7660, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7661, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 885), None)"},
+    {"id": 7662, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7663, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 890), None)"},
+    {"id": 7664, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7665, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 912), None)"},
+    {"id": 7666, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7667, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 917), None)"},
+    {"id": 7668, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7669, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 936), None)"},
+    {"id": 7670, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7671, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 941), None)"},
+    {"id": 7672, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7673, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 970), None)"},
+    {"id": 7674, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7675, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 975), None)"},
+    {"id": 7676, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7677, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 994), None)"},
+    {"id": 7678, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7679, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 999), None)"},
+    {"id": 7680, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7681, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1021), None)"},
+    {"id": 7682, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7683, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1026), None)"},
+    {"id": 7684, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7685, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1040), None)"},
+    {"id": 7686, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7687, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1045), None)"},
+    {"id": 7688, "kind": "Literal (Int (0L, NTUint (Resolved Pointer)))"},
+    {"id": 7689, "kind": "Intrinsic { Module = MemRef\n            Operation ..."},
+    {"id": 7690, "kind": "Application (NodeId 7689, [NodeId 1172; NodeId 768..."},
+    {"id": 7691, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7692, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1199), None)"},
+    {"id": 7693, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7694, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1204), None)"},
+    {"id": 7695, "kind": "DUEliminate\n  (NodeId 1196, 1, \"Some\",\n   TVar { I..."},
+    {"id": 1197, "kind": "Binding (\"result\", false, false, None)"},
+    {"id": 7696, "kind": "CaseElimination\n  (NodeId 1196,\n   [{ Pattern =\n  ..."},
+    {"id": 7697, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7698, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1225), None)"},
+    {"id": 7699, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7700, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1230), None)"},
+    {"id": 7701, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7702, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1255), None)"},
+    {"id": 7703, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7704, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1260), None)"},
+    {"id": 7705, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7706, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1285), None)"},
+    {"id": 7707, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7708, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1290), None)"},
+    {"id": 7709, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7710, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1315), None)"},
+    {"id": 7711, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7712, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1320), None)"},
+    {"id": 7713, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7714, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1342), None)"},
+    {"id": 7715, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7716, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1347), None)"},
+    {"id": 7717, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7718, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1369), None)"},
+    {"id": 7719, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7720, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1374), None)"},
+    {"id": 7721, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7722, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1393), None)"},
+    {"id": 7723, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7724, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1398), None)"},
+    {"id": 7725, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7726, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1417), None)"},
+    {"id": 7727, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7728, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1422), None)"},
+    {"id": 7729, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7730, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1447), None)"},
+    {"id": 7731, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7732, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1452), None)"},
+    {"id": 7733, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7734, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1477), None)"},
+    {"id": 7735, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7736, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1482), None)"},
+    {"id": 7737, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7738, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1501), None)"},
+    {"id": 7739, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7740, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1506), None)"},
+    {"id": 7741, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7742, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1525), None)"},
+    {"id": 7743, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7744, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1530), None)"},
+    {"id": 7745, "kind": "DUEliminate\n  (NodeId 1522, 1, \"Some\",\n   TVar { I..."},
+    {"id": 1523, "kind": "Binding (\"result\", false, false, None)"},
+    {"id": 7746, "kind": "CaseElimination\n  (NodeId 1522,\n   [{ Pattern =\n  ..."},
+    {"id": 7747, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7748, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1548), None)"},
+    {"id": 7749, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7750, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1553), None)"},
+    {"id": 7751, "kind": "DUEliminate\n  (NodeId 1545, 1, \"Some\",\n   TVar { I..."},
+    {"id": 1546, "kind": "Binding (\"result\", false, false, None)"},
+    {"id": 7752, "kind": "CaseElimination\n  (NodeId 1545,\n   [{ Pattern =\n  ..."},
+    {"id": 7753, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7754, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1571), None)"},
+    {"id": 7755, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7756, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1576), None)"},
+    {"id": 7757, "kind": "DUEliminate\n  (NodeId 1568, 1, \"Some\",\n   TVar { I..."},
+    {"id": 1569, "kind": "Binding (\"result\", false, false, None)"},
+    {"id": 7758, "kind": "CaseElimination\n  (NodeId 1568,\n   [{ Pattern =\n  ..."},
+    {"id": 7759, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7760, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1614), None)"},
+    {"id": 7761, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7762, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1619), None)"},
+    {"id": 7763, "kind": "DUEliminate\n  (NodeId 1611, 1, \"Some\",\n   TVar { I..."},
+    {"id": 1612, "kind": "Binding (\"result\", false, false, None)"},
+    {"id": 7764, "kind": "CaseElimination\n  (NodeId 1611,\n   [{ Pattern =\n  ..."},
+    {"id": 7765, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7766, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1634), None)"},
+    {"id": 7767, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7768, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1639), None)"},
+    {"id": 7769, "kind": "DUEliminate\n  (NodeId 1631, 1, \"Some\",\n   TVar { I..."},
+    {"id": 1632, "kind": "Binding (\"result\", false, false, None)"},
+    {"id": 7770, "kind": "CaseElimination\n  (NodeId 1631,\n   [{ Pattern =\n  ..."},
+    {"id": 7771, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7772, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1654), None)"},
+    {"id": 7773, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7774, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1659), None)"},
+    {"id": 7775, "kind": "DUEliminate\n  (NodeId 1651, 1, \"Some\",\n   TVar { I..."},
+    {"id": 1652, "kind": "Binding (\"result\", false, false, None)"},
+    {"id": 7776, "kind": "CaseElimination\n  (NodeId 1651,\n   [{ Pattern =\n  ..."},
+    {"id": 7777, "kind": "Literal (Int (0L, NTUint (Resolved Pointer)))"},
+    {"id": 7778, "kind": "Intrinsic { Module = MemRef\n            Operation ..."},
+    {"id": 7779, "kind": "Application (NodeId 7778, [NodeId 1801; NodeId 777..."},
+    {"id": 7780, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7781, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1825), None)"},
+    {"id": 7782, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7783, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1830), None)"},
+    {"id": 7784, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7785, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1858), None)"},
+    {"id": 7786, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7787, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1863), None)"},
+    {"id": 7788, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7789, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1888), None)"},
+    {"id": 7790, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7791, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1893), None)"},
+    {"id": 7792, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7793, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1918), None)"},
+    {"id": 7794, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7795, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1923), None)"},
+    {"id": 7796, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7797, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1948), None)"},
+    {"id": 7798, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7799, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1953), None)"},
+    {"id": 7800, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7801, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 1978), None)"},
+    {"id": 7802, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7803, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 1983), None)"},
+    {"id": 7804, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7805, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2011), None)"},
+    {"id": 7806, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7807, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2016), None)"},
+    {"id": 7808, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7809, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2044), None)"},
+    {"id": 7810, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7811, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2049), None)"},
+    {"id": 7812, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7813, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2083), None)"},
+    {"id": 7814, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7815, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2088), None)"},
+    {"id": 7816, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7817, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2122), None)"},
+    {"id": 7818, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7819, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2127), None)"},
+    {"id": 7820, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7821, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2152), None)"},
+    {"id": 7822, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7823, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2157), None)"},
+    {"id": 7824, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7825, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2182), None)"},
+    {"id": 7826, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7827, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2187), None)"},
+    {"id": 7828, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7829, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2218), None)"},
+    {"id": 7830, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7831, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2223), None)"},
+    {"id": 7832, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7833, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2254), None)"},
+    {"id": 7834, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7835, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2259), None)"},
+    {"id": 7836, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7837, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2281), None)"},
+    {"id": 7838, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7839, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2286), None)"},
+    {"id": 7840, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7841, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2311), None)"},
+    {"id": 7842, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7843, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2316), None)"},
+    {"id": 7844, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7845, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2338), None)"},
+    {"id": 7846, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7847, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2343), None)"},
+    {"id": 7848, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7849, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2368), None)"},
+    {"id": 7850, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7851, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2373), None)"},
+    {"id": 7852, "kind": "Literal (Int (0L, NTUint (Resolved Pointer)))"},
+    {"id": 7853, "kind": "Intrinsic { Module = MemRef\n            Operation ..."},
+    {"id": 7854, "kind": "Application (NodeId 7853, [NodeId 2467; NodeId 785..."},
+    {"id": 7855, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7856, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2492), None)"},
+    {"id": 7857, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7858, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2497), None)"},
+    {"id": 7859, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7860, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2516), None)"},
+    {"id": 7861, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7862, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2521), None)"},
+    {"id": 7863, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7864, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2540), None)"},
+    {"id": 7865, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7866, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2545), None)"},
+    {"id": 7867, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7868, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2561), None)"},
+    {"id": 7869, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7870, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2566), None)"},
+    {"id": 7871, "kind": "DUEliminate\n  (NodeId 2558, 1, \"Some\",\n   TVar { I..."},
+    {"id": 2559, "kind": "Binding (\"result\", false, false, None)"},
+    {"id": 7872, "kind": "CaseElimination\n  (NodeId 2558,\n   [{ Pattern =\n  ..."},
+    {"id": 7873, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7874, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2590), None)"},
+    {"id": 7875, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7876, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2595), None)"},
+    {"id": 7877, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7878, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2621), None)"},
+    {"id": 7879, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7880, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2626), None)"},
+    {"id": 7881, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7882, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2645), None)"},
+    {"id": 7883, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7884, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2650), None)"},
+    {"id": 7885, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7886, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2683), None)"},
+    {"id": 7887, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7888, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2688), None)"},
+    {"id": 7889, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7890, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2714), None)"},
+    {"id": 7891, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7892, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2719), None)"},
+    {"id": 7893, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7894, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2739), None)"},
+    {"id": 7895, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7896, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2744), None)"},
+    {"id": 7897, "kind": "DUEliminate\n  (NodeId 2736, 1, \"Some\",\n   TVar { I..."},
+    {"id": 2737, "kind": "Binding (\"result\", false, false, None)"},
+    {"id": 7898, "kind": "CaseElimination\n  (NodeId 2736,\n   [{ Pattern =\n  ..."},
+    {"id": 7899, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7900, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2768), None)"},
+    {"id": 7901, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7902, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2773), None)"},
+    {"id": 7903, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7904, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2792), None)"},
+    {"id": 7905, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7906, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2797), None)"},
+    {"id": 7907, "kind": "Literal (Int (0L, NTUint (Resolved Pointer)))"},
+    {"id": 7908, "kind": "Intrinsic { Module = MemRef\n            Operation ..."},
+    {"id": 7909, "kind": "Application (NodeId 7908, [NodeId 2899; NodeId 790..."},
+    {"id": 7910, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7911, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2920), None)"},
+    {"id": 7912, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7913, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2925), None)"},
+    {"id": 7914, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7915, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2947), None)"},
+    {"id": 7916, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7917, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2952), None)"},
+    {"id": 7918, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7919, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 2983), None)"},
+    {"id": 7920, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7921, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 2988), None)"},
+    {"id": 7922, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7923, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 3010), None)"},
+    {"id": 7924, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7925, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 3015), None)"},
+    {"id": 7926, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7927, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 3040), None)"},
+    {"id": 7928, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7929, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 3045), None)"},
+    {"id": 7930, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7931, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 3070), None)"},
+    {"id": 7932, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7933, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 3075), None)"},
+    {"id": 7934, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7935, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 3103), None)"},
+    {"id": 7936, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7937, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 3108), None)"},
+    {"id": 7938, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7939, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 3127), None)"},
+    {"id": 7940, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7941, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 3132), None)"},
+    {"id": 7942, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7943, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 3151), None)"},
+    {"id": 7944, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7945, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 3156), None)"},
+    {"id": 7946, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7947, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 3178), None)"},
+    {"id": 7948, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7949, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 3183), None)"},
+    {"id": 7950, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7951, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 3205), None)"},
+    {"id": 7952, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7953, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 3210), None)"},
+    {"id": 7954, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7955, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 3232), None)"},
+    {"id": 7956, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7957, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 3237), None)"},
+    {"id": 7958, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7959, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 3259), None)"},
+    {"id": 7960, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7961, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 3264), None)"},
+    {"id": 7962, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7963, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 3293), None)"},
+    {"id": 7964, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7965, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 3298), None)"},
+    {"id": 7966, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7967, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 3323), None)"},
+    {"id": 7968, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7969, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 3328), None)"},
+    {"id": 7970, "kind": "Literal (Int (0L, NTUint (Resolved Pointer)))"},
+    {"id": 7971, "kind": "Intrinsic { Module = MemRef\n            Operation ..."},
+    {"id": 7972, "kind": "Application (NodeId 7971, [NodeId 3411; NodeId 797..."},
+    {"id": 7973, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7974, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 3426), None)"},
+    {"id": 7975, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7976, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 3431), None)"},
+    {"id": 7977, "kind": "DUEliminate\n  (NodeId 3423, 1, \"Some\",\n   TVar { I..."},
+    {"id": 3424, "kind": "Binding (\"result\", false, false, None)"},
+    {"id": 7978, "kind": "CaseElimination\n  (NodeId 3423,\n   [{ Pattern =\n  ..."},
+    {"id": 7979, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7980, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 3449), None)"},
+    {"id": 7981, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7982, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 3454), None)"},
+    {"id": 7983, "kind": "DUEliminate\n  (NodeId 3446, 1, \"Some\",\n   TVar { I..."},
+    {"id": 3447, "kind": "Binding (\"result\", false, false, None)"},
+    {"id": 7984, "kind": "CaseElimination\n  (NodeId 3446,\n   [{ Pattern =\n  ..."},
+    {"id": 7985, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7986, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 3469), None)"},
+    {"id": 7987, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7988, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 3474), None)"},
+    {"id": 7989, "kind": "DUEliminate\n  (NodeId 3466, 1, \"Some\",\n   TVar { I..."},
+    {"id": 3467, "kind": "Binding (\"result\", false, false, None)"},
+    {"id": 7990, "kind": "CaseElimination\n  (NodeId 3466,\n   [{ Pattern =\n  ..."},
+    {"id": 7991, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7992, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 3492), None)"},
+    {"id": 7993, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 7994, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 3497), None)"},
+    {"id": 7995, "kind": "DUEliminate\n  (NodeId 3489, 1, \"Some\",\n   TVar { I..."},
+    {"id": 3490, "kind": "Binding (\"result\", false, false, None)"},
+    {"id": 7996, "kind": "CaseElimination\n  (NodeId 3489,\n   [{ Pattern =\n  ..."},
+    {"id": 7997, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 7998, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 3568), None)"},
+    {"id": 7999, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 8000, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 3573), None)"},
+    {"id": 8001, "kind": "DUEliminate\n  (NodeId 3565, 1, \"Some\",\n   TVar { I..."},
+    {"id": 3566, "kind": "Binding (\"result\", false, false, None)"},
+    {"id": 8002, "kind": "CaseElimination\n  (NodeId 3565,\n   [{ Pattern =\n  ..."},
+    {"id": 8003, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 8004, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 3602), None)"},
+    {"id": 8005, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 8006, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 3607), None)"},
+    {"id": 8007, "kind": "DUEliminate\n  (NodeId 3599, 1, \"Some\",\n   TVar { I..."},
+    {"id": 3600, "kind": "Binding (\"result\", false, false, None)"},
+    {"id": 8008, "kind": "CaseElimination\n  (NodeId 3599,\n   [{ Pattern =\n  ..."},
+    {"id": 8009, "kind": "Literal (Int (0L, NTUint (Resolved Pointer)))"},
+    {"id": 8010, "kind": "Intrinsic { Module = MemRef\n            Operation ..."},
+    {"id": 8011, "kind": "Application (NodeId 8010, [NodeId 3640; NodeId 800..."},
+    {"id": 8012, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 8013, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 3655), None)"},
+    {"id": 8014, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 8015, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 3660), None)"},
+    {"id": 8016, "kind": "DUEliminate\n  (NodeId 3652, 1, \"Some\",\n   TVar { I..."},
+    {"id": 3653, "kind": "Binding (\"result\", false, false, None)"},
+    {"id": 8017, "kind": "CaseElimination\n  (NodeId 3652,\n   [{ Pattern =\n  ..."},
+    {"id": 8018, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 8019, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 3678), None)"},
+    {"id": 8020, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 8021, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 3683), None)"},
+    {"id": 8022, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 8023, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 3699), None)"},
+    {"id": 8024, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 8025, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 3704), None)"},
+    {"id": 8026, "kind": "DUEliminate\n  (NodeId 3696, 1, \"Some\",\n   TVar { I..."},
+    {"id": 3697, "kind": "Binding (\"result\", false, false, None)"},
+    {"id": 8027, "kind": "CaseElimination\n  (NodeId 3696,\n   [{ Pattern =\n  ..."},
+    {"id": 8028, "kind": "DUConstruct (\"Ok\", 0, None, None)"},
+    {"id": 8029, "kind": "DUConstruct (\"Ok\", 0, Some (NodeId 3716), None)"},
+    {"id": 8030, "kind": "DUConstruct (\"Error\", 1, None, None)"},
+    {"id": 8031, "kind": "DUConstruct (\"Error\", 1, Some (NodeId 3721), None)"},
+    {"id": 8032, "kind": "DUEliminate\n  (NodeId 3713, 1, \"Some\",\n   TVar { I..."},
+    {"id": 3714, "kind": "Binding (\"result\", false, false, None)"},
+    {"id": 8033, "kind": "CaseElimination\n  (NodeId 3713,\n   [{ Pattern =\n  ..."},
+    {"id": 8034, "kind": "Lambda\n  ([(\"h\",\n     TVar\n       { Id = 479\n     ..."},
+    {"id": 8035, "kind": "DUConstruct (\"SysV_AMD64\", 0, None, None)"},
+    {"id": 8036, "kind": "DUConstruct (\"RDI\", 5, None, None)"},
+    {"id": 8037, "kind": "DUConstruct (\"RSI\", 4, None, None)"},
+    {"id": 8038, "kind": "DUConstruct (\"RDX\", 3, None, None)"},
+    {"id": 8039, "kind": "DUConstruct (\"R10\", 10, None, None)"},
+    {"id": 8040, "kind": "DUConstruct (\"R8\", 8, None, None)"},
+    {"id": 8041, "kind": "DUConstruct (\"R9\", 9, None, None)"},
+    {"id": 8042, "kind": "DUConstruct (\"RAX\", 0, None, None)"},
+    {"id": 8043, "kind": "DUConstruct (\"RAX\", 0, None, None)"},
+    {"id": 8044, "kind": "DUConstruct (\"Syscall\", 0, None, None)"},
+    {"id": 8045, "kind": "DUConstruct (\"X86_64\", 0, None, None)"},
+    {"id": 8046, "kind": "DUConstruct (\"Linux\", 0, None, None)"},
+    {"id": 8047, "kind": "DUConstruct (\"Little\", 0, None, None)"},
+    {"id": 8048, "kind": "DUConstruct (\"SysV_AMD64\", 0, None, None)"},
+    {"id": 8049, "kind": "DUConstruct (\"RDI\", 5, None, None)"},
+    {"id": 8050, "kind": "DUConstruct (\"RSI\", 4, None, None)"},
+    {"id": 8051, "kind": "DUConstruct (\"RDX\", 3, None, None)"},
+    {"id": 8052, "kind": "DUConstruct (\"R10\", 10, None, None)"},
+    {"id": 8053, "kind": "DUConstruct (\"R8\", 8, None, None)"},
+    {"id": 8054, "kind": "DUConstruct (\"R9\", 9, None, None)"},
+    {"id": 8055, "kind": "DUConstruct (\"RAX\", 0, None, None)"},
+    {"id": 8056, "kind": "DUConstruct (\"RAX\", 0, None, None)"},
+    {"id": 8057, "kind": "DUConstruct (\"Syscall\", 0, None, None)"},
+    {"id": 8058, "kind": "DUConstruct (\"ArgcArgv\", 0, None, None)"},
+    {"id": 8059, "kind": "Intrinsic { Module = MemRef\n            Operation ..."},
+    {"id": 8060, "kind": "Application (NodeId 8059, [NodeId 5781])"},
+    {"id": 8061, "kind": "Intrinsic { Module = MemRef\n            Operation ..."},
+    {"id": 8062, "kind": "Application (NodeId 8061, [NodeId 5786])"},
+    {"id": 8063, "kind": "Intrinsic { Module = MemRef\n            Operation ..."},
+    {"id": 8064, "kind": "Application (NodeId 8063, [NodeId 5791])"},
+    {"id": 8065, "kind": "Intrinsic { Module = MemRef\n            Operation ..."},
+    {"id": 8066, "kind": "Application (NodeId 8065, [NodeId 6059])"},
+    {"id": 8067, "kind": "Intrinsic { Module = MemRef\n            Operation ..."},
+    {"id": 8068, "kind": "Application (NodeId 8067, [NodeId 6064])"},
+    {"id": 8069, "kind": "Intrinsic { Module = MemRef\n            Operation ..."},
+    {"id": 8070, "kind": "Application (NodeId 8069, [NodeId 6069])"},
+    {"id": 8071, "kind": "Intrinsic { Module = MemRef\n            Operation ..."},
+    {"id": 8072, "kind": "Application (NodeId 8071, [NodeId 6074])"},
+    {"id": 8073, "kind": "Intrinsic { Module = MemRef\n            Operation ..."},
+    {"id": 8074, "kind": "Application (NodeId 8073, [NodeId 6079])"},
+    {"id": 8075, "kind": "Intrinsic { Module = MemRef\n            Operation ..."},
+    {"id": 8076, "kind": "Application (NodeId 8075, [NodeId 6084])"},
+    {"id": 8077, "kind": "Intrinsic { Module = MemRef\n            Operation ..."},
+    {"id": 8078, "kind": "Application (NodeId 8077, [NodeId 6089])"},
+    {"id": 8079, "kind": "Intrinsic { Module = MemRef\n            Operation ..."},
+    {"id": 8080, "kind": "Application (NodeId 8079, [NodeId 6094])"},
+    {"id": 8081, "kind": "Intrinsic { Module = MemRef\n            Operation ..."},
+    {"id": 8082, "kind": "Application (NodeId 8081, [NodeId 6099])"},
+    {"id": 8083, "kind": "DUConstruct (\"Some\", 1, None, None)"},
+    {"id": 8084, "kind": "DUConstruct (\"Some\", 1, Some (NodeId 6295), None)"},
+    {"id": 8085, "kind": "DUConstruct (\"None\", 0, None, None)"},
+    {"id": 8086, "kind": "DUEliminate\n  (NodeId 6376, 1, \"Some\",\n   TVar { I..."},
+    {"id": 6389, "kind": "Binding (\"mapResult\", false, false, None)"},
+    {"id": 8087, "kind": "CaseElimination\n  (NodeId 6376,\n   [{ Pattern =\n  ..."},
+    {"id": 8088, "kind": "Intrinsic { Module = MemRef\n            Operation ..."},
+    {"id": 8089, "kind": "Application (NodeId 8088, [NodeId 6464])"},
+    {"id": 8090, "kind": "DUEliminate\n  (NodeId 6510, 1, \"Some\",\n   TVar { I..."},
+    {"id": 6518, "kind": "Binding (\"xhdl\", false, false, None)"},
+    {"id": 8091, "kind": "CaseElimination\n  (NodeId 6510,\n   [{ Pattern =\n  ..."},
+    {"id": 8092, "kind": "Intrinsic { Module = MemRef\n            Operation ..."},
+    {"id": 8093, "kind": "Application (NodeId 8092, [NodeId 6597])"},
+    {"id": 8094, "kind": "DUConstruct (\"Some\", 1, None, None)"},
+    {"id": 8095, "kind": "DUConstruct (\"Some\", 1, Some (NodeId 6734), None)"},
+    {"id": 8096, "kind": "DUConstruct (\"Some\", 1, None, None)"},
+    {"id": 8097, "kind": "DUConstruct (\"Some\", 1, Some (NodeId 6852), None)"},
+    {"id": 8098, "kind": "Intrinsic { Module = MemRef\n            Operation ..."},
+    {"id": 8099, "kind": "Application (NodeId 8098, [NodeId 7171])"},
+    {"id": 8100, "kind": "Intrinsic { Module = MemRef\n            Operation ..."},
+    {"id": 8101, "kind": "Application (NodeId 8100, [NodeId 7205])"},
+    {"id": 8102, "kind": "Intrinsic { Module = MemRef\n            Operation ..."},
+    {"id": 8103, "kind": "Application (NodeId 8102, [NodeId 7259])"},
+    {"id": 8104, "kind": "DUConstruct (\"Some\", 1, None, None)"},
+    {"id": 8105, "kind": "DUConstruct (\"Some\", 1, Some (NodeId 7440), None)"}
+  ]
+}

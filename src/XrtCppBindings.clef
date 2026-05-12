@@ -1,0 +1,218 @@
+/// XRT C++ API bindings for HelloNappy — NPU dispatch via hw_context path.
+///
+/// Hand-rolled FidelityExtern declarations against Itanium-mangled C++ symbols
+/// in libxrt_coreutil.so. These bind directly to xrt::device, xrt::hw_context,
+/// xrt::kernel, xrt::bo, and xrt::run via their pimpl shared_ptr storage
+/// (16 bytes each, 8-byte aligned).
+///
+/// Phase 1: Manual bindings for the subset needed by NPU element-wise multiply.
+/// Future phases will have Farscape generate these from C++ class declarations,
+/// with Composer's PSG providing destructor placement via escape analysis.
+///
+/// ABI conventions (SysV x86_64, Itanium C++ ABI):
+///   - C1 constructors:  this_ptr + args → void
+///   - D1 destructors:   this_ptr → void
+///   - Methods:          this_ptr + args → scalar result
+///   - const T& params:  nativeint (pointer to T storage)
+///   - Pimpl objects:    16 bytes stack-allocated, passed by pointer
+///   - std::string_view: 16 bytes POD {const char*, size_t}
+///   - std::string:      32 bytes (GCC __cxx11 SSO layout)
+///   - chrono::ms:       8 bytes (single int64)
+module HelloNappy.XrtCpp
+
+// ═══════════════════════════════════════════════════════════
+// xrt::device — pimpl<device_impl>, 16 bytes
+// ═══════════════════════════════════════════════════════════
+
+/// xrt::device::device(unsigned int device_index)
+/// C1 complete object constructor.
+[<FidelityExtern("xrt_coreutil", "_ZN3xrt6deviceC1Ej")>]
+let deviceConstruct (this: nativeint) (deviceIndex: uint) : unit =
+    NativeDefault.zeroed ()
+
+/// xrt::device::~device()
+/// D1 complete object destructor — decrements shared_ptr refcount.
+[<FidelityExtern("xrt_coreutil", "_ZN3xrt6deviceD1Ev")>]
+let deviceDestruct (this: nativeint) : unit =
+    NativeDefault.zeroed ()
+
+/// xrt::device::register_xclbin(const xrt::xclbin&) -> xrt::uuid
+/// Registers xclbin metadata with device for hw_context creation.
+///
+/// Return type xrt::uuid (16 bytes) is classified as MEMORY under SysV x86_64
+/// because xrt::uuid has a non-trivial constructor. The callee expects a hidden
+/// sret pointer as the first argument (rdi), shifting this to rsi and the
+/// xclbin ref to rdx. The binding must pass caller-allocated return storage
+/// as the leading parameter.
+///
+/// If xrt::uuid were trivially copyable, it would return in rax:rdx and no
+/// sret would be needed. The C test harness (test_register_xclbin.c) confirms
+/// which convention applies.
+[<FidelityExtern("xrt_coreutil", "_ZN3xrt6device15register_xclbinERKNS_6xclbinE")>]
+let deviceRegisterXclbin (retStorage: nativeint) (this: nativeint) (xclbin: nativeint) : unit =
+    NativeDefault.zeroed ()
+
+// ═══════════════════════════════════════════════════════════
+// xrt::xclbin — pimpl<xclbin_impl>, 16 bytes
+// ═══════════════════════════════════════════════════════════
+
+/// xrt::xclbin::xclbin(const axlf*)
+/// C1 complete object constructor — parses xclbin from in-memory axlf buffer.
+/// The caller reads the .xclbin file into memory and passes the buffer pointer.
+/// This avoids the string_view constructor, which throws std::bad_alloc on
+/// XRT 2.21.0 (confirmed via C test harness). The axlf* path is also safer:
+/// file I/O stays in Clef's control, and no C++ exceptions are thrown for
+/// file-not-found or permission errors.
+[<FidelityExtern("xrt_coreutil", "_ZN3xrt6xclbinC1EPK4axlf")>]
+let xclbinConstructFromBuffer (this: nativeint) (axlfPtr: nativeint) : unit =
+    NativeDefault.zeroed ()
+
+/// xrt::xclbin::xclbin(const std::string_view&)
+/// C1 complete object constructor — parses xclbin from file path.
+/// NOTE: Throws std::bad_alloc on XRT 2.21.0 (known issue). Use
+/// xclbinConstructFromBuffer instead. Retained for reference.
+[<FidelityExtern("xrt_coreutil", "_ZN3xrt6xclbinC1ERKSt17basic_string_viewIcSt11char_traitsIcEE")>]
+let xclbinConstruct (this: nativeint) (pathStringView: nativeint) : unit =
+    NativeDefault.zeroed ()
+
+/// xrt::xclbin::~xclbin() — NOT EXPORTED from libxrt_coreutil.so.
+/// The destructor is compiler-synthesized inline (shared_ptr<xclbin_impl>).
+/// Phase 1: xclbin leaks on process exit. Phase 2: Farscape generates shared_ptr teardown.
+// [<FidelityExtern("xrt_coreutil", "_ZN3xrt6xclbinD1Ev")>]
+// let xclbinDestruct (this: nativeint) : unit =
+//     NativeDefault.zeroed ()
+
+// ═══════════════════════════════════════════════════════════
+// xrt::hw_context — pimpl<hw_context_impl>, 16 bytes
+// C++ only; no C API equivalent. Required for NPU dispatch.
+// ═══════════════════════════════════════════════════════════
+
+/// xrt::hw_context::hw_context(const device&, const uuid&, access_mode)
+/// C1 complete object constructor.
+/// access_mode enum: exclusive=0, shared=1
+[<FidelityExtern("xrt_coreutil", "_ZN3xrt10hw_contextC1ERKNS_6deviceERKNS_4uuidENS0_11access_modeE")>]
+let hwContextConstruct (this: nativeint) (device: nativeint) (uuid: nativeint) (accessMode: int) : unit =
+    NativeDefault.zeroed ()
+
+/// xrt::hw_context::~hw_context()
+/// D1 complete object destructor.
+[<FidelityExtern("xrt_coreutil", "_ZN3xrt10hw_contextD1Ev")>]
+let hwContextDestruct (this: nativeint) : unit =
+    NativeDefault.zeroed ()
+
+// ═══════════════════════════════════════════════════════════
+// xrt::kernel — pimpl<kernel_impl>, 16 bytes
+// ═══════════════════════════════════════════════════════════
+
+/// xrt::kernel::kernel(const hw_context&, const std::string&)
+/// C1 complete object constructor — NPU path requiring hw_context.
+/// std::string param: pointer to 32-byte GCC __cxx11 string (SSO layout).
+[<FidelityExtern("xrt_coreutil", "_ZN3xrt6kernelC1ERKNS_10hw_contextERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE")>]
+let kernelConstruct (this: nativeint) (hwContext: nativeint) (name: nativeint) : unit =
+    NativeDefault.zeroed ()
+
+/// xrt::kernel::~kernel()
+/// D1 complete object destructor.
+[<FidelityExtern("xrt_coreutil", "_ZN3xrt6kernelD1Ev")>]
+let kernelDestruct (this: nativeint) : unit =
+    NativeDefault.zeroed ()
+
+/// xrt::kernel::group_id(int argno) const
+/// Returns memory bank group for a kernel argument index.
+[<FidelityExtern("xrt_coreutil", "_ZNK3xrt6kernel8group_idEi")>]
+let kernelGroupId (this: nativeint) (argno: int) : int =
+    NativeDefault.zeroed ()
+
+// ═══════════════════════════════════════════════════════════
+// xrt::bo (buffer object) — pimpl<bo_impl>, 16 bytes
+// ═══════════════════════════════════════════════════════════
+
+/// xrt::bo::bo(const device&, size_t size, bo::flags flags, unsigned int group)
+/// Allocates device buffer with specified flags and memory group.
+/// bo::flags enum values: normal=0, cacheable=1<<24, host_only=1<<25
+[<FidelityExtern("xrt_coreutil", "_ZN3xrt2boC1ERKNS_6deviceEmNS0_5flagsEj")>]
+let boConstructDevice (this: nativeint) (device: nativeint) (size: unativeint) (flags: uint) (group: uint) : unit =
+    NativeDefault.zeroed ()
+
+/// xrt::bo::~bo()
+/// D1 complete object destructor.
+[<FidelityExtern("xrt_coreutil", "_ZN3xrt2boD1Ev")>]
+let boDestruct (this: nativeint) : unit =
+    NativeDefault.zeroed ()
+
+/// xrt::bo::map() — returns void* host mapping.
+[<FidelityExtern("xrt_coreutil", "_ZN3xrt2bo3mapEv")>]
+let boMap (this: nativeint) : nativeint =
+    NativeDefault.zeroed ()
+
+/// xrt::bo::sync(xclBOSyncDirection dir, size_t size, size_t offset)
+/// dir: 0 = host-to-device, 1 = device-to-host
+[<FidelityExtern("xrt_coreutil", "_ZN3xrt2bo4syncE18xclBOSyncDirectionmm")>]
+let boSync (this: nativeint) (dir: int) (size: unativeint) (offset: unativeint) : unit =
+    NativeDefault.zeroed ()
+
+/// xrt::bo::size() const — returns buffer size in bytes.
+[<FidelityExtern("xrt_coreutil", "_ZNK3xrt2bo4sizeEv")>]
+let boSize (this: nativeint) : unativeint =
+    NativeDefault.zeroed ()
+
+// ═══════════════════════════════════════════════════════════
+// xrt::run — pimpl<run_impl>, 16 bytes
+// ═══════════════════════════════════════════════════════════
+
+/// xrt::run::run(const kernel&)
+/// C1 complete object constructor.
+[<FidelityExtern("xrt_coreutil", "_ZN3xrt3runC1ERKNS_6kernelE")>]
+let runConstruct (this: nativeint) (kernel: nativeint) : unit =
+    NativeDefault.zeroed ()
+
+/// xrt::run::~run()
+/// D1 complete object destructor.
+[<FidelityExtern("xrt_coreutil", "_ZN3xrt3runD1Ev")>]
+let runDestruct (this: nativeint) : unit =
+    NativeDefault.zeroed ()
+
+/// xrt::run::set_arg_at_index(int index, const void* data, size_t size)
+/// Sets a scalar kernel argument at the given index.
+[<FidelityExtern("xrt_coreutil", "_ZN3xrt3run16set_arg_at_indexEiPKvm")>]
+let runSetArgScalar (this: nativeint) (index: int) (data: nativeint) (size: unativeint) : unit =
+    NativeDefault.zeroed ()
+
+/// xrt::run::set_arg_at_index(int index, const xrt::bo&)
+/// Sets a buffer object kernel argument at the given index.
+[<FidelityExtern("xrt_coreutil", "_ZN3xrt3run16set_arg_at_indexEiRKNS_2boE")>]
+let runSetArgBO (this: nativeint) (index: int) (bo: nativeint) : unit =
+    NativeDefault.zeroed ()
+
+/// xrt::run::start()
+[<FidelityExtern("xrt_coreutil", "_ZN3xrt3run5startEv")>]
+let runStart (this: nativeint) : unit =
+    NativeDefault.zeroed ()
+
+/// xrt::run::wait(const std::chrono::milliseconds&)
+/// Param: pointer to 8-byte int64 holding millisecond count.
+/// Returns ert_cmd_state enum (int).
+[<FidelityExtern("xrt_coreutil", "_ZNK3xrt3run4waitERKNSt6chrono8durationIlSt5ratioILl1ELl1000EEEE")>]
+let runWait (this: nativeint) (timeoutMs: nativeint) : int =
+    NativeDefault.zeroed ()
+
+// ═══════════════════════════════════════════════════════════
+// C API — uuid extraction (avoids struct-return ABI complexity)
+// ═══════════════════════════════════════════════════════════
+
+/// xrtXclbinAllocFilename — C API, creates xclbin handle from file path.
+/// Used alongside xrtXclbinGetUUID to extract uuid bytes into caller buffer.
+[<FidelityExtern("xrt_coreutil", "xrtXclbinAllocFilename")>]
+let xclbinAllocFilename (path: nativeptr<byte>) : option<nativeint> =
+    NativeDefault.zeroed ()
+
+/// xrtXclbinGetUUID — C API, writes 16-byte uuid into caller-provided buffer.
+/// Avoids xclbin::get_uuid() which returns uuid by value ({i64,i64} in rax:rdx).
+[<FidelityExtern("xrt_coreutil", "xrtXclbinGetUUID")>]
+let xclbinGetUUID (xhdl: nativeint) (uuidBuf: nativeint) : int =
+    NativeDefault.zeroed ()
+
+/// xrtXclbinFreeHandle — C API, releases xclbin handle.
+[<FidelityExtern("xrt_coreutil", "xrtXclbinFreeHandle")>]
+let xclbinFreeHandle (xhdl: nativeint) : int =
+    NativeDefault.zeroed ()
