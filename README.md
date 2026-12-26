@@ -14,6 +14,9 @@ ExternCall path it uses for `libc`.
 
 ## Architecture
 
+The proposed next application is a [Clef-owned speech pipeline](https://forge.spkez.dev/FidelityFramework/HelloNappy/wiki/speech-port)
+with specialist vocabulary, CPU decoding, and NPU acoustic inference.
+
 HelloNappy is structured as two Fidelity projects with distinct compilation targets:
 
 ```
@@ -39,7 +42,7 @@ stream). Both must be in the host's working directory when the executable runs.
 
 The kernel is a **pure binary function lifted to a spatial design**:
 
-```fsharp
+```clef
 type ElementKernel<'T> = {
     Compute: 'T -> 'T -> 'T
     Shape: { Elements: int; Grain: int }
@@ -88,7 +91,7 @@ zero-initializes it (a zeroed region is equivalent to a null `shared_ptr`), and
 calls the Itanium C1 constructor through a `[<FidelityExtern>]` whose target is
 the mangled symbol:
 
-```fsharp
+```clef
 [<FidelityExtern("xrt_coreutil", "_ZN3xrt6deviceC1Ej")>]
 let deviceConstruct (this: nativeint) (deviceIndex: uint) : unit =
     NativeDefault.zeroed ()
@@ -109,7 +112,7 @@ the embedded `shared_ptr<xclbin_impl>` and is **not exported** from
 on process exit; for a short-lived dispatch program this is acceptable. Phase 2
 (Farscape `OnClass`) will generate the `shared_ptr` teardown sequence directly,
 rather than calling through a missing symbol. See
-[docs/cpp-pimpl-lifetime-design.md](docs/cpp-pimpl-lifetime-design.md) for the
+[cpp-pimpl-lifetime-design](https://forge.spkez.dev/FidelityFramework/HelloNappy/wiki/cpp-pimpl-lifetime-design) for the
 full analysis.
 
 ## Dispatch Pipeline
@@ -171,14 +174,14 @@ and a `pimpl-lifecycle-lowering` MLIR plugin will let the witness emit the
 destructor `func.call` at the correct scope boundary automatically. The
 design analysis is in:
 
-- [docs/cpp-pimpl-lifetime-design.md](docs/cpp-pimpl-lifetime-design.md) —
+- [cpp-pimpl-lifetime-design](https://forge.spkez.dev/FidelityFramework/HelloNappy/wiki/cpp-pimpl-lifetime-design) —
   ABI verification, coeffect carrier design, ExternCall reuse, byref safety
-- [docs/psg-destructor-lifetime-inference.md](docs/psg-destructor-lifetime-inference.md) —
+- [psg-destructor-lifetime-inference](https://forge.spkez.dev/FidelityFramework/HelloNappy/wiki/psg-destructor-lifetime-inference) —
   how escape kinds map to destructor placement
-- [docs/farscape-pilot-cpp-navigation.md](docs/farscape-pilot-cpp-navigation.md) —
+- [farscape-pilot-cpp-navigation](https://forge.spkez.dev/FidelityFramework/HelloNappy/wiki/farscape-pilot-cpp-navigation) —
   classifying mixed C/C++ driver libraries and routing `OnClass` through
   the Pilot
-- [docs/plan-farscape-sret-detection.md](docs/plan-farscape-sret-detection.md) —
+- [plan-farscape-sret-detection](https://forge.spkez.dev/FidelityFramework/HelloNappy/wiki/plan-farscape-sret-detection) —
   detecting the SysV sret convention for value-returning C++ methods
 
 Once Phase 2 lands, [src/XrtCppBindings.clef](src/XrtCppBindings.clef) and the
@@ -195,14 +198,16 @@ Clef source (host)                       Clef source (kernel)
   -> clang -> ELF + libxrt_coreutil link   -> Vitis / Peano -> .xclbin + insts.bin
 ```
 
+The commands assume a `clef` build with the corresponding target and matching platform libraries. The recorded hardware results apply to the original toolchain.
+
 ```bash
 # Build the NPU kernel (produces HelloNappyKernel.xclbin + HelloNappyKernel_insts.bin)
 cd kernel
-/path/to/Composer compile HelloNappyKernel.fidproj
+clef compile HelloNappyKernel.fidproj
 
 # Build the host
 cd ..
-/path/to/Composer compile HelloNappy.fidproj
+clef compile HelloNappy.fidproj
 
 # Stage both kernel artifacts next to the host executable, then run
 cp kernel/targets/HelloNappyKernel.xclbin       targets/
