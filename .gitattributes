@@ -1,0 +1,7 @@
+*.clef text eol=lf
+*.clefx text eol=lf
+*.clefc text eol=lf
+
+# Exclude generated MLIR/LLVM build intermediates from language statistics
+targets/** linguist-generated=true linguist-detectable=false
+**/targets/** linguist-generated=true linguist-detectable=false
