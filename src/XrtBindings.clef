@@ -9,7 +9,7 @@
 ///   - xrtRunSetArg for DPU kernel arguments (opcode, instr, ninstr, bo0..bo2)
 ///
 /// Once CCS supports the full Farscape-generated binding surface, these
-/// can be replaced by `open Fidelity.XRT.Device.Api` etc.
+/// can be replaced by `open XRT.Device.Api` etc.
 module HelloNappy.Xrt
 
 // ─── Device ───

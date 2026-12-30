@@ -14,7 +14,7 @@ ExternCall path it uses for `libc`.
 
 ## Architecture
 
-The proposed next application is a [Clef-owned speech pipeline](https://forge.spkez.dev/FidelityFramework/HelloNappy/wiki/speech-port)
+The proposed next application is a [Clef-owned speech pipeline](https://forge.brdpt.dev/FidelityFramework/HelloNappy/wiki/speech-port)
 with specialist vocabulary, CPU decoding, and NPU acoustic inference.
 
 HelloNappy is structured as two Fidelity projects with distinct compilation targets:
@@ -112,7 +112,7 @@ the embedded `shared_ptr<xclbin_impl>` and is **not exported** from
 on process exit; for a short-lived dispatch program this is acceptable. Phase 2
 (Farscape `OnClass`) will generate the `shared_ptr` teardown sequence directly,
 rather than calling through a missing symbol. See
-[cpp-pimpl-lifetime-design](https://forge.spkez.dev/FidelityFramework/HelloNappy/wiki/cpp-pimpl-lifetime-design) for the
+[cpp-pimpl-lifetime-design](https://forge.brdpt.dev/FidelityFramework/HelloNappy/wiki/cpp-pimpl-lifetime-design) for the
 full analysis.
 
 ## Dispatch Pipeline
@@ -146,7 +146,7 @@ A few of these steps exist for ABI reasons rather than convenience:
 
 - **xclbin from `const axlf*`, not `string_view`.** The `string_view` ctor
   throws `std::bad_alloc` on XRT 2.21.0 (confirmed via C test harness in
-  [targets/](targets/)). The host opens the file via `Fidelity.Libc.IO`,
+  [targets/](targets/)). The host opens the file via `Libc.IO`,
   `mmap`s it, and hands the buffer to the `const axlf*` ctor instead. File
   I/O stays in Clef's control; no C++ exceptions are raised for missing files.
 - **UUID extraction via the C API.** `device.register_xclbin` returns
@@ -174,14 +174,14 @@ and a `pimpl-lifecycle-lowering` MLIR plugin will let the witness emit the
 destructor `func.call` at the correct scope boundary automatically. The
 design analysis is in:
 
-- [cpp-pimpl-lifetime-design](https://forge.spkez.dev/FidelityFramework/HelloNappy/wiki/cpp-pimpl-lifetime-design) —
+- [cpp-pimpl-lifetime-design](https://forge.brdpt.dev/FidelityFramework/HelloNappy/wiki/cpp-pimpl-lifetime-design) —
   ABI verification, coeffect carrier design, ExternCall reuse, byref safety
-- [psg-destructor-lifetime-inference](https://forge.spkez.dev/FidelityFramework/HelloNappy/wiki/psg-destructor-lifetime-inference) —
+- [psg-destructor-lifetime-inference](https://forge.brdpt.dev/FidelityFramework/HelloNappy/wiki/psg-destructor-lifetime-inference) —
   how escape kinds map to destructor placement
-- [farscape-pilot-cpp-navigation](https://forge.spkez.dev/FidelityFramework/HelloNappy/wiki/farscape-pilot-cpp-navigation) —
+- [farscape-pilot-cpp-navigation](https://forge.brdpt.dev/FidelityFramework/HelloNappy/wiki/farscape-pilot-cpp-navigation) —
   classifying mixed C/C++ driver libraries and routing `OnClass` through
   the Pilot
-- [plan-farscape-sret-detection](https://forge.spkez.dev/FidelityFramework/HelloNappy/wiki/plan-farscape-sret-detection) —
+- [plan-farscape-sret-detection](https://forge.brdpt.dev/FidelityFramework/HelloNappy/wiki/plan-farscape-sret-detection) —
   detecting the SysV sret convention for value-returning C++ methods
 
 Once Phase 2 lands, [src/XrtCppBindings.clef](src/XrtCppBindings.clef) and the

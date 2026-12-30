@@ -165,29 +165,29 @@ let main _ =
     let mutable xclbinFileSize = 0L
     if err = 0 then
         Console.writeln "  [npu] Loading xclbin: HelloNappyKernel.xclbin"
-        let xclbinFd = Fidelity.Libc.IO.openat -100 (Some "HelloNappyKernel.xclbin".Pointer) 0
+        let xclbinFd = Libc.IO.openat -100 (Some "HelloNappyKernel.xclbin".Pointer) 0
         if xclbinFd < 0 then
             Console.writeln "  FAILED: HelloNappyKernel.xclbin not found in working directory"
             err <- 1
         else
-            xclbinFileSize <- Fidelity.Libc.IO.lseek xclbinFd 0L 2
-            let _ = Fidelity.Libc.IO.lseek xclbinFd 0L 0
+            xclbinFileSize <- Libc.IO.lseek xclbinFd 0L 2
+            let _ = Libc.IO.lseek xclbinFd 0L 0
             if xclbinFileSize <= 0L then
                 Console.writeln "  FAILED: xclbin file is empty or lseek failed"
-                let _ = Fidelity.Libc.IO.close xclbinFd
+                let _ = Libc.IO.close xclbinFd
                 err <- 1
             else
                 Console.write "  [npu] Xclbin file: "
                 Console.write (Format.int (int xclbinFileSize))
                 Console.writeln " bytes"
                 // mmap the file: PROT_READ=1, MAP_PRIVATE=2
-                match Fidelity.Libc.Memory.mmap None (unativeint xclbinFileSize) 1 2 xclbinFd 0L with
+                match Libc.Memory.mmap None (unativeint xclbinFileSize) 1 2 xclbinFd 0L with
                 | None ->
                     Console.writeln "  FAILED: mmap returned NULL"
-                    let _ = Fidelity.Libc.IO.close xclbinFd
+                    let _ = Libc.IO.close xclbinFd
                     err <- 1
                 | Some mapResult ->
-                    let _ = Fidelity.Libc.IO.close xclbinFd
+                    let _ = Libc.IO.close xclbinFd
                     if mapResult = -1n then  // MAP_FAILED = (void*)-1
                         Console.writeln "  FAILED: mmap of xclbin file (MAP_FAILED)"
                         err <- 1
@@ -283,16 +283,16 @@ let main _ =
     let mutable ninstr = 0u
     if err = 0 then
         Console.writeln "  [npu] Loading instructions: HelloNappyKernel_insts.bin"
-        let instrFd = Fidelity.Libc.IO.openat -100 (Some "HelloNappyKernel_insts.bin".Pointer) 0
+        let instrFd = Libc.IO.openat -100 (Some "HelloNappyKernel_insts.bin".Pointer) 0
         if instrFd < 0 then
             Console.writeln "  FAILED: could not open instruction file"
             err <- 1
         else
-            let instrFileSize = Fidelity.Libc.IO.lseek instrFd 0L 2
-            let _ = Fidelity.Libc.IO.lseek instrFd 0L 0
+            let instrFileSize = Libc.IO.lseek instrFd 0L 2
+            let _ = Libc.IO.lseek instrFd 0L 0
             if instrFileSize <= 0L then
                 Console.writeln "  FAILED: instruction file is empty or lseek failed"
-                let _ = Fidelity.Libc.IO.close instrFd
+                let _ = Libc.IO.close instrFd
                 err <- 1
             else
                 let instrBytes = unativeint instrFileSize
@@ -309,11 +309,11 @@ let main _ =
                 let instrMap = boMap boInstrAddr
                 if instrMap = 0n then
                     Console.writeln "  FAILED: instruction buffer map"
-                    let _ = Fidelity.Libc.IO.close instrFd
+                    let _ = Libc.IO.close instrFd
                     err <- 1
                 else
-                    let bytesRead = Fidelity.Libc.IO.read instrFd (Some instrMap) instrBytes
-                    let _ = Fidelity.Libc.IO.close instrFd
+                    let bytesRead = Libc.IO.read instrFd (Some instrMap) instrBytes
+                    let _ = Libc.IO.close instrFd
                     if int64 bytesRead <> instrFileSize then
                         Console.writeln "  FAILED: incomplete instruction read"
                         err <- 1
@@ -444,7 +444,7 @@ let main _ =
         deviceDestruct deviceAddr
     // Release mmap'd xclbin buffer
     if xclbinBufPtr <> 0n then
-        let _ = Fidelity.Libc.Memory.munmap (Some xclbinBufPtr) (unativeint xclbinFileSize)
+        let _ = Libc.Memory.munmap (Some xclbinBufPtr) (unativeint xclbinFileSize)
         ()
 
     if err = 0 then

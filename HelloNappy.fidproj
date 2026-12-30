@@ -15,9 +15,9 @@ arch = "x86_64"
 word_size = 64
 
 [dependencies]
-platform = { path = "../Fidelity.Platform/Profiles/Linux_x86_64_Default/Fidelity.Platform.fidproj" }
+platform = { path = "../Platform/Profiles/Linux_x86_64_Default/Platform.fidproj" }
 # Farscape-generated libc bindings (open, read, lseek, close, etc.)
-libc = { path = "../Fidelity.Platform/Environments/Linux/x86_64/Fidelity.Libc.fidproj" }
+libc = { path = "../Platform/Environments/Linux/x86_64/Libc.fidproj" }
 
 [build]
 sources = [
